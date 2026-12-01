@@ -2,6 +2,201 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-01T06-31-47Z-cycle-9608",
+      "t": "2026-12-01T06:31:47Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-01T06-31-47Z-cycle-9608.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "twilight",
+        "weather": "brouillard",
+        "context": "au crépuscule, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2163,
+          "area_grow": 7.16,
+          "clipped": false,
+          "shade": 1.065,
+          "kept": 1.0,
+          "area_ratio": 0.00305,
+          "duration_s": 6.5,
+          "frames": 4,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 1.977,
+          "seen_as": []
+        },
+        "box": [
+          0.6953,
+          0.9028,
+          0.0172,
+          0.0389
+        ],
+        "trace": [
+          [
+            1796106701.01,
+            0.9625,
+            0.8778,
+            0.0219,
+            0.0194
+          ],
+          [
+            1796106702.3,
+            0.8,
+            0.9528,
+            0.025,
+            0.025
+          ],
+          [
+            1796106703.79,
+            0.6953,
+            0.9028,
+            0.0172,
+            0.0389
+          ],
+          [
+            1796106707.49,
+            0.75,
+            0.9278,
+            0.0422,
+            0.0722
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-01T06-31-47Z-cycle-9608.jpg"
+    },
+    {
+      "id": "2026-12-01T06-30-24Z-missed-9607",
+      "t": "2026-12-01T06:30:24Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-01T06-30-24Z-missed-9607.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "twilight",
+        "weather": "brouillard",
+        "context": "au crépuscule, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.9616,
+          "area_grow": 2.46,
+          "clipped": false,
+          "shade": 1.301,
+          "kept": 0.238,
+          "area_ratio": 0.00141,
+          "duration_s": 19.6,
+          "frames": 12,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.689,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.1422,
+          0.8889,
+          0.0719,
+          0.0444
+        ]
+      },
+      "closeup": "data/closeups/2026-12-01T06-30-24Z-missed-9607.jpg"
+    },
+    {
+      "id": "2026-12-01T06-27-19Z-motion-9605",
+      "t": "2026-12-01T06:27:19Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-01T06-27-19Z-motion-9605.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "twilight",
+        "weather": "brouillard",
+        "context": "au crépuscule, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3845,
+          "area_grow": 162.61,
+          "clipped": false,
+          "shade": 1.788,
+          "kept": 0.511,
+          "area_ratio": 0.06917,
+          "duration_s": 3.4,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.305,
+          "seen_as": []
+        },
+        "box": [
+          0.275,
+          0.2222,
+          0.3,
+          0.2306
+        ]
+      },
+      "closeup": "data/closeups/2026-12-01T06-27-19Z-motion-9605.jpg"
+    },
+    {
+      "id": "2026-12-01T06-27-19Z-missed-9606",
+      "t": "2026-12-01T06:27:19Z",
+      "type": "missed",
+      "label": "Masse dans le ciel",
+      "zone": "sky",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-01T06-27-19Z-missed-9606.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Trop large pour un avion. Nuage, ou changement de lumière.",
+        "period": "twilight",
+        "weather": "brouillard",
+        "context": "au crépuscule, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0743,
+          "area_grow": 785.85,
+          "clipped": true,
+          "shade": 1.413,
+          "kept": 0.562,
+          "area_ratio": 0.41271,
+          "duration_s": 3.4,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.103,
+          "seen_as": []
+        },
+        "refused": "sky_mass",
+        "box": [
+          0.475,
+          0.0222,
+          0.525,
+          0.7861
+        ]
+      },
+      "closeup": "data/closeups/2026-12-01T06-27-19Z-missed-9606.jpg"
+    },
+    {
       "id": "2026-12-01T06-18-20Z-missed-9604",
       "t": "2026-12-01T06:18:20Z",
       "type": "missed",
