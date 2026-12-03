@@ -2,6 +2,48 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-03T19-08-20Z-missed-11402",
+      "t": "2026-12-03T19:08:20Z",
+      "type": "missed",
+      "label": "Masse dans le ciel",
+      "zone": "sky",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-03T19-08-20Z-missed-11402.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Trop large pour un avion. Nuage, ou changement de lumière.",
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.5899,
+          "area_grow": 7.22,
+          "clipped": true,
+          "shade": 1.153,
+          "kept": 0.698,
+          "area_ratio": 0.03913,
+          "duration_s": 29.9,
+          "frames": 24,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.011,
+          "seen_as": []
+        },
+        "refused": "sky_mass",
+        "box": [
+          0.575,
+          0.8722,
+          0.3063,
+          0.1278
+        ]
+      },
+      "closeup": "data/closeups/2026-12-03T19-08-20Z-missed-11402.jpg"
+    },
+    {
       "id": "2026-12-03T18-22-32Z-missed-11401",
       "t": "2026-12-03T18:22:32Z",
       "type": "missed",
@@ -867961,48 +868003,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-03T20-41-27Z-missed-5379.jpg"
-    },
-    {
-      "id": "2026-11-03T19-01-18Z-missed-5378",
-      "t": "2026-11-03T19:01:18Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "other",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-03T19-01-18Z-missed-5378.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "night",
-        "weather": "brouillard",
-        "context": "de nuit, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1378,
-          "area_grow": 2.16,
-          "clipped": false,
-          "shade": 1.025,
-          "kept": 0.7,
-          "area_ratio": 0.0011,
-          "duration_s": 6.0,
-          "frames": 7,
-          "width_m": 0.7,
-          "height_m": 1.5,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.53,
-          "drift_rate": 0.784,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.7984,
-          0.7694,
-          0.0172,
-          0.0639
-        ]
-      },
-      "closeup": "data/closeups/2026-11-03T19-01-18Z-missed-5378.jpg"
     }
   ]
 }
