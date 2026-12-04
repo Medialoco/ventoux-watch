@@ -2,6 +2,609 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-04T08-37-34Z-missed-11489",
+      "t": "2026-12-04T08:37:34Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-04T08-37-34Z-missed-11489.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2701,
+          "area_grow": 0.19,
+          "clipped": false,
+          "shade": 0.778,
+          "kept": 0.5,
+          "area_ratio": 0.00017,
+          "duration_s": 19.9,
+          "frames": 14,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.185,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.9094,
+          0.6306,
+          0.0203,
+          0.0444
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-37-34Z-missed-11489.jpg"
+    },
+    {
+      "id": "2026-12-04T08-35-58Z-motion-11488",
+      "t": "2026-12-04T08:35:58Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-04T08-35-58Z-motion-11488.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.7879,
+          "area_grow": 2.23,
+          "clipped": false,
+          "shade": 1.173,
+          "kept": 0.211,
+          "area_ratio": 0.00192,
+          "duration_s": 26.0,
+          "frames": 19,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.185,
+          "seen_as": []
+        },
+        "box": [
+          0.1516,
+          0.8472,
+          0.1562,
+          0.0861
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-35-58Z-motion-11488.jpg"
+    },
+    {
+      "id": "2026-12-04T08-31-57Z-person-11487",
+      "t": "2026-12-04T08:31:57Z",
+      "type": "person",
+      "label": "Piéton",
+      "zone": "road",
+      "confidence": 0.478,
+      "thumb": "data/thumbs/2026-12-04T08-31-57Z-person-11487.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.0292,
+          "area_grow": 0.18,
+          "clipped": false,
+          "shade": 0.73,
+          "kept": 0.75,
+          "area_ratio": 0.00078,
+          "duration_s": 2.5,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.373,
+          "seen_as": [
+            "person 0.48 sur 47%"
+          ]
+        },
+        "box": [
+          0.6912,
+          0.7111,
+          0.028,
+          0.1268
+        ],
+        "trace": [
+          [
+            1796373115.34,
+            0.6703,
+            0.725,
+            0.0469,
+            0.0917
+          ],
+          [
+            1796373116.63,
+            0.6906,
+            0.7167,
+            0.0453,
+            0.0889
+          ],
+          [
+            1796373117.82,
+            0.7109,
+            0.7583,
+            0.0234,
+            0.0333
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-31-57Z-person-11487.jpg"
+    },
+    {
+      "id": "2026-12-04T08-30-24Z-cycle-11486",
+      "t": "2026-12-04T08:30:24Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-04T08-30-24Z-cycle-11486.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2064,
+          "area_grow": 1.1,
+          "clipped": false,
+          "shade": 4.521,
+          "kept": 0.125,
+          "area_ratio": 0.0013,
+          "duration_s": 2.7,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 1.081,
+          "seen_as": []
+        },
+        "box": [
+          0.9172,
+          0.9417,
+          0.025,
+          0.0472
+        ],
+        "trace": [
+          [
+            1796373021.5,
+            0.9172,
+            0.9417,
+            0.025,
+            0.0472
+          ],
+          [
+            1796373022.83,
+            0.9469,
+            0.7833,
+            0.0531,
+            0.0222
+          ],
+          [
+            1796373024.23,
+            0.9812,
+            0.7333,
+            0.0187,
+            0.0694
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-30-24Z-cycle-11486.jpg"
+    },
+    {
+      "id": "2026-12-04T08-28-32Z-cycle-11485",
+      "t": "2026-12-04T08:28:32Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-04T08-28-32Z-cycle-11485.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0939,
+          "area_grow": 2.36,
+          "clipped": false,
+          "shade": 1.258,
+          "kept": 0.062,
+          "area_ratio": 0.00313,
+          "duration_s": 5.2,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.535,
+          "seen_as": []
+        },
+        "box": [
+          0.9094,
+          0.8417,
+          0.0281,
+          0.0472
+        ],
+        "trace": [
+          [
+            1796372906.87,
+            0.9094,
+            0.8417,
+            0.0281,
+            0.0472
+          ],
+          [
+            1796372909.42,
+            0.975,
+            0.7611,
+            0.025,
+            0.0306
+          ],
+          [
+            1796372912.04,
+            0.9703,
+            0.7417,
+            0.0297,
+            0.1056
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-28-32Z-cycle-11485.jpg"
+    },
+    {
+      "id": "2026-12-04T08-27-30Z-cycle-11484",
+      "t": "2026-12-04T08:27:30Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-04T08-27-30Z-cycle-11484.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2843,
+          "area_grow": 2.63,
+          "clipped": false,
+          "shade": 0.746,
+          "kept": 0.375,
+          "area_ratio": 0.00264,
+          "duration_s": 17.8,
+          "frames": 14,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.482,
+          "seen_as": [
+            "person 0.40 sur 93%"
+          ]
+        },
+        "box": [
+          0.5844,
+          0.7667,
+          0.0297,
+          0.0889
+        ],
+        "trace": [
+          [
+            1796372832.65,
+            0.8453,
+            0.6556,
+            0.0172,
+            0.0583
+          ],
+          [
+            1796372833.97,
+            0.8266,
+            0.6722,
+            0.0203,
+            0.0472
+          ],
+          [
+            1796372835.12,
+            0.8016,
+            0.6778,
+            0.0203,
+            0.0639
+          ],
+          [
+            1796372836.91,
+            0.7672,
+            0.6889,
+            0.0281,
+            0.075
+          ],
+          [
+            1796372839.0,
+            0.7516,
+            0.7111,
+            0.0234,
+            0.0583
+          ],
+          [
+            1796372840.29,
+            0.7156,
+            0.7167,
+            0.0234,
+            0.075
+          ],
+          [
+            1796372841.5,
+            0.6859,
+            0.725,
+            0.0203,
+            0.0889
+          ],
+          [
+            1796372842.76,
+            0.6547,
+            0.7417,
+            0.0203,
+            0.0806
+          ],
+          [
+            1796372844.09,
+            0.6125,
+            0.7556,
+            0.0187,
+            0.0833
+          ],
+          [
+            1796372845.34,
+            0.5844,
+            0.7667,
+            0.0297,
+            0.0889
+          ],
+          [
+            1796372846.63,
+            0.5844,
+            0.7667,
+            0.0297,
+            0.0889
+          ],
+          [
+            1796372847.95,
+            0.5844,
+            0.7667,
+            0.0297,
+            0.0889
+          ],
+          [
+            1796372849.16,
+            0.5844,
+            0.7667,
+            0.0297,
+            0.0889
+          ],
+          [
+            1796372850.46,
+            0.5844,
+            0.7667,
+            0.0297,
+            0.0889
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-27-30Z-cycle-11484.jpg"
+    },
+    {
+      "id": "2026-12-04T08-27-07Z-vehicle-11483",
+      "t": "2026-12-04T08:27:07Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "road",
+      "confidence": 0.808,
+      "thumb": "data/thumbs/2026-12-04T08-27-07Z-vehicle-11483.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.1098,
+          "area_grow": 0.02,
+          "clipped": true,
+          "shade": 4.127,
+          "kept": 0.287,
+          "area_ratio": 0.00063,
+          "duration_s": 5.3,
+          "frames": 4,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.097,
+          "seen_as": [
+            "car 0.86 sur 0%",
+            "car 0.82 sur 0%",
+            "car 0.81 sur 98%",
+            "car 0.72 sur 3%"
+          ]
+        },
+        "box": [
+          0.7884,
+          0.7979,
+          0.2116,
+          0.2021
+        ],
+        "trace": [
+          [
+            1796372822.17,
+            0.8141,
+            0.8222,
+            0.1703,
+            0.1778
+          ],
+          [
+            1796372824.68,
+            0.9781,
+            0.7472,
+            0.0219,
+            0.0611
+          ],
+          [
+            1796372826.28,
+            0.8234,
+            0.8667,
+            0.1344,
+            0.1333
+          ],
+          [
+            1796372827.5,
+            0.975,
+            0.8333,
+            0.025,
+            0.025
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-27-07Z-vehicle-11483.jpg"
+    },
+    {
+      "id": "2026-12-04T08-25-59Z-cycle-11482",
+      "t": "2026-12-04T08:25:59Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-04T08-25-59Z-cycle-11482.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2099,
+          "area_grow": 1.01,
+          "clipped": false,
+          "shade": 0.696,
+          "kept": 0.467,
+          "area_ratio": 0.00102,
+          "duration_s": 12.6,
+          "frames": 10,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.64,
+          "seen_as": []
+        },
+        "box": [
+          0.7875,
+          0.6861,
+          0.0234,
+          0.0611
+        ],
+        "trace": [
+          [
+            1796372747.14,
+            0.7531,
+            0.7056,
+            0.0172,
+            0.0583
+          ],
+          [
+            1796372748.4,
+            0.7734,
+            0.6972,
+            0.0187,
+            0.0639
+          ],
+          [
+            1796372749.67,
+            0.7875,
+            0.6861,
+            0.0234,
+            0.0611
+          ],
+          [
+            1796372751.11,
+            0.8063,
+            0.6806,
+            0.0203,
+            0.05
+          ],
+          [
+            1796372752.37,
+            0.8234,
+            0.6694,
+            0.0187,
+            0.05
+          ],
+          [
+            1796372753.69,
+            0.9391,
+            0.8028,
+            0.0281,
+            0.0361
+          ],
+          [
+            1796372755.09,
+            0.9391,
+            0.8028,
+            0.0281,
+            0.0361
+          ],
+          [
+            1796372757.13,
+            0.9391,
+            0.8028,
+            0.0281,
+            0.0361
+          ],
+          [
+            1796372758.51,
+            0.9391,
+            0.8028,
+            0.0281,
+            0.0361
+          ],
+          [
+            1796372759.71,
+            0.9391,
+            0.8028,
+            0.0281,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-04T08-25-59Z-cycle-11482.jpg"
+    },
+    {
       "id": "2026-12-04T08-22-42Z-cycle-11481",
       "t": "2026-12-04T08:22:42Z",
       "type": "cycle",
@@ -869902,368 +870505,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-04T08-40-14Z-cycle-5427.jpg"
-    },
-    {
-      "id": "2026-11-04T08-35-32Z-motion-5426",
-      "t": "2026-11-04T08:35:32Z",
-      "type": "motion",
-      "label": "Mouvement détecté",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-04T08-35-32Z-motion-5426.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1032,
-          "area_grow": 1.52,
-          "clipped": false,
-          "shade": 1.314,
-          "kept": 0.056,
-          "area_ratio": 0.00069,
-          "duration_s": 3.8,
-          "frames": 4,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.364,
-          "seen_as": []
-        },
-        "box": [
-          0.4891,
-          0.5861,
-          0.075,
-          0.0333
-        ]
-      },
-      "closeup": "data/closeups/2026-11-04T08-35-32Z-motion-5426.jpg"
-    },
-    {
-      "id": "2026-11-04T08-31-22Z-person-5425",
-      "t": "2026-11-04T08:31:22Z",
-      "type": "person",
-      "label": "Piéton",
-      "zone": "road",
-      "confidence": 0.598,
-      "thumb": "data/thumbs/2026-11-04T08-31-22Z-person-5425.jpg",
-      "clip_url": "",
-      "detail": {
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.2098,
-          "area_grow": 0.45,
-          "clipped": false,
-          "shade": 0.53,
-          "kept": 0.133,
-          "area_ratio": 0.00063,
-          "duration_s": 10.0,
-          "frames": 9,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.838,
-          "seen_as": [
-            "person 0.60 sur 90%"
-          ]
-        },
-        "box": [
-          0.7149,
-          0.7187,
-          0.0253,
-          0.083
-        ],
-        "trace": [
-          [
-            1793781072.33,
-            0.7172,
-            0.7278,
-            0.0219,
-            0.0639
-          ],
-          [
-            1793781073.52,
-            0.7516,
-            0.7139,
-            0.0172,
-            0.0556
-          ],
-          [
-            1793781074.66,
-            0.7812,
-            0.7028,
-            0.0172,
-            0.0639
-          ],
-          [
-            1793781076.15,
-            0.8063,
-            0.6889,
-            0.0187,
-            0.0556
-          ],
-          [
-            1793781077.35,
-            0.8313,
-            0.6806,
-            0.0141,
-            0.0472
-          ],
-          [
-            1793781078.47,
-            0.8531,
-            0.6667,
-            0.0141,
-            0.05
-          ],
-          [
-            1793781079.65,
-            0.8719,
-            0.6583,
-            0.0156,
-            0.0417
-          ],
-          [
-            1793781080.87,
-            0.8891,
-            0.65,
-            0.0156,
-            0.0361
-          ],
-          [
-            1793781082.31,
-            0.9062,
-            0.6389,
-            0.0141,
-            0.0444
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-04T08-31-22Z-person-5425.jpg"
-    },
-    {
-      "id": "2026-11-04T08-29-13Z-vehicle-5424",
-      "t": "2026-11-04T08:29:13Z",
-      "type": "vehicle",
-      "label": "Voiture",
-      "zone": "road",
-      "confidence": 0.85,
-      "thumb": "data/thumbs/2026-11-04T08-29-13Z-vehicle-5424.jpg",
-      "clip_url": "",
-      "detail": {
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.3513,
-          "area_grow": 0.08,
-          "clipped": true,
-          "shade": 1.21,
-          "kept": 0.308,
-          "area_ratio": 0.00177,
-          "duration_s": 3.8,
-          "frames": 4,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 1.035,
-          "seen_as": [
-            "car 0.86 sur 0%",
-            "car 0.85 sur 74%",
-            "car 0.82 sur 0%",
-            "car 0.79 sur 5%"
-          ]
-        },
-        "box": [
-          0.9057,
-          0.711,
-          0.0943,
-          0.2631
-        ],
-        "trace": [
-          [
-            1793780949.54,
-            0.9125,
-            0.7389,
-            0.0875,
-            0.2611
-          ],
-          [
-            1793780950.78,
-            0.5875,
-            0.7222,
-            0.1156,
-            0.0889
-          ],
-          [
-            1793780951.97,
-            0.5891,
-            0.7722,
-            0.0453,
-            0.0333
-          ],
-          [
-            1793780953.33,
-            0.5891,
-            0.7667,
-            0.0531,
-            0.0333
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-04T08-29-13Z-vehicle-5424.jpg"
-    },
-    {
-      "id": "2026-11-04T08-28-26Z-motion-5423",
-      "t": "2026-11-04T08:28:26Z",
-      "type": "motion",
-      "label": "Mouvement détecté",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-04T08-28-26Z-motion-5423.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1723,
-          "area_grow": 0.75,
-          "clipped": false,
-          "shade": 1.301,
-          "kept": 0.0,
-          "area_ratio": 0.00046,
-          "duration_s": 16.0,
-          "frames": 6,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.211,
-          "seen_as": []
-        },
-        "box": [
-          0.5578,
-          0.5944,
-          0.0453,
-          0.0194
-        ]
-      },
-      "closeup": "data/closeups/2026-11-04T08-28-26Z-motion-5423.jpg"
-    },
-    {
-      "id": "2026-11-04T08-24-35Z-cycle-5422",
-      "t": "2026-11-04T08:24:35Z",
-      "type": "cycle",
-      "label": "Vélo",
-      "zone": "road",
-      "confidence": 0.5,
-      "thumb": "data/thumbs/2026-11-04T08-24-35Z-cycle-5422.jpg",
-      "clip_url": "",
-      "detail": {
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1356,
-          "area_grow": 1.0,
-          "clipped": false,
-          "shade": 0.883,
-          "kept": 0.5,
-          "area_ratio": 0.00141,
-          "duration_s": 9.5,
-          "frames": 8,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.388,
-          "seen_as": []
-        },
-        "box": [
-          0.8797,
-          0.6472,
-          0.0281,
-          0.05
-        ],
-        "trace": [
-          [
-            1793780665.84,
-            0.8797,
-            0.6472,
-            0.0281,
-            0.05
-          ],
-          [
-            1793780667.15,
-            0.8922,
-            0.6389,
-            0.0281,
-            0.0306
-          ],
-          [
-            1793780668.31,
-            0.9047,
-            0.6361,
-            0.0266,
-            0.025
-          ],
-          [
-            1793780669.58,
-            0.9172,
-            0.6306,
-            0.0219,
-            0.0444
-          ],
-          [
-            1793780670.78,
-            0.9281,
-            0.625,
-            0.025,
-            0.0361
-          ],
-          [
-            1793780671.94,
-            0.9359,
-            0.6167,
-            0.0234,
-            0.0278
-          ],
-          [
-            1793780673.16,
-            0.95,
-            0.6167,
-            0.0187,
-            0.0139
-          ],
-          [
-            1793780675.35,
-            0.9578,
-            0.7611,
-            0.0422,
-            0.0333
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-04T08-24-35Z-cycle-5422.jpg"
     }
   ]
 }
