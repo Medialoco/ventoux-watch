@@ -2,21 +2,22 @@
 
 *[In English](README.en.md)*
 
-Webradio. **Musique libre uniquement** ([Dogmazic](https://play.dogmazic.net/)). Sélection, mix, voix, encodage et publication sur un **Raspberry Pi 5** à Los Angeles. **Flux YouTube associé** : webcam du Mont Serein (1 image/s, OpenCV MOG2, YOLO11s ONNX) ; relais Cannes si la playlist HLS du col se ferme.
+Webradio de musique libre ([Dogmazic](https://play.dogmazic.net/)). Sélection, mix, voix, encodage et publication sur un Raspberry Pi 5 à Los Angeles.
 
-**Écouter (HLS)** : `https://freetechnoradio.tech/index.m3u8`
+Le flux YouTube associé montre la webcam du Mont Serein, analysée à 1 image/s (OpenCV MOG2, YOLO11s ONNX). Si la playlist HLS de la webcam s'arrête, le flux bascule sur Cannes.
 
-Veilleur **v0.6.48**.
+Veilleur v0.6.48.
 
 ## Écouter
 
 | Rôle | URL / fichier |
 | --- | --- |
-| Audio (annuaires, VLC) | `https://freetechnoradio.tech/index.m3u8` |
-| Écoute dans le navigateur | [freetechnoradio.tech](https://freetechnoradio.tech/) (même URL ; le navigateur reçoit la page joueur via `Accept: text/html`) |
+| Audio HLS (annuaires, VLC) | `https://freetechnoradio.tech/index.m3u8` |
+| Page joueur | [freetechnoradio.tech](https://freetechnoradio.tech/) (même URL, servie sur `Accept: text/html`) |
 | Site | [watch.freetechnoradio.tech](https://watch.freetechnoradio.tech/) |
 | YouTube | id dans `data/direct.json` · [chaîne](https://www.youtube.com/channel/UCvN0sNcj5JM9tklIkAlGi7g) |
-| Playlist Dogmazic | [play.dogmazic.net …4803](https://play.dogmazic.net/playlist.php?action=show_playlist&playlist_id=4803) · sync : `scripts/dogmazic_playlist.py --verifie` |
+| Playlist Dogmazic | [n° 4803](https://play.dogmazic.net/playlist.php?action=show_playlist&playlist_id=4803) · synchro : `scripts/dogmazic_playlist.py --verifie` |
+
 ## Développement
 
 Mac :
@@ -29,7 +30,7 @@ uv pip install --python .venv/bin/python -r requirements-export.txt
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`models/yolo11s.onnx` est versionné. Le Pi n’installe pas PyTorch.
+`models/yolo11s.onnx` est versionné ; PyTorch n'est pas installé sur le Pi.
 
 Pi :
 
@@ -37,19 +38,19 @@ Pi :
 ssh ventoux 'bash -s' < scripts/pi_install.sh
 ```
 
-Déploiement : `.venv/bin/python -m scripts.deploie` (veille) · `--flux` si `watcher/stream.py` ou le serveur radio change (≥ 1 h entre deux `--flux`, ou `--quand-meme`).
+Déploiement : `.venv/bin/python -m scripts.deploie`. Ajouter `--flux` si `watcher/stream.py` ou le serveur radio a changé ; deux `--flux` doivent être espacés d'au moins 1 h, sauf avec `--quand-meme`.
 
-La page radio lit `data/release.json` pour le numéro affiché, l’URL HLS (`stream`), la page joueur (`player`) et les liens (repo, site) : on peut le bumper dans git sans redémarrer le flux sur le Pi.
+`data/release.json` fournit à la page radio la version affichée, l'URL HLS (`stream`), l'URL du joueur (`player`) et les liens. Le modifier dans git ne nécessite pas de redémarrer le flux.
 
 ## Radio HTTPS
 
-- Serveur : `watcher/radio_serveur.py`, port **8767**, segments `data/radio/`.
-- URL publique : `config/radio_public.env` ou `radio.public_url` → `data/radio.json`.
-- Hôte stable : **freetechnoradio.tech** (`radio.tunnel_hostname`) ; l'ancien hôte freetechnoradio.benoit-prieur.fr est servi par le même tunnel, tunnel Cloudflare `ventoux-radio`, service `ventoux-radio-tunnel`.
-- Recréation tunnel : README historique dans git ; exemple `config/cloudflared-radio.yml.example`. Token dans `config/radio_tunnel.token` (hors git).
+- Serveur : `watcher/radio_serveur.py`, port 8767, segments dans `data/radio/`.
+- URL publique : `config/radio_public.env` ou `radio.public_url`, écrite dans `data/radio.json`.
+- Hôte : `freetechnoradio.tech` (`radio.tunnel_hostname`), via le tunnel Cloudflare `ventoux-radio` (service `ventoux-radio-tunnel`). L'ancien hôte `freetechnoradio.benoit-prieur.fr` passe par le même tunnel.
+- Recréer le tunnel : `config/cloudflared-radio.yml.example` et l'historique git. Jeton dans `config/radio_tunnel.token` (hors git).
 
-## Ailleurs
+## Voir aussi
 
 [`infra.md`](infra.md) · [`incidents.md`](incidents.md) · [`plan.md`](plan.md)
 
-Secrets : `config/local.json` (ignoré par git).
+Secrets : `config/local.json` (hors git).

@@ -2,21 +2,22 @@
 
 *[Français](README.md)*
 
-Web radio. **Free music only** ([Dogmazic](https://play.dogmazic.net/)). Track selection, mix, voice, encode and publish on a **Raspberry Pi 5** in Los Angeles. **Associated YouTube feed**: Mont Serein webcam (1 frame/s, OpenCV MOG2, YOLO11s ONNX); Cannes backup when the pass HLS playlist closes.
+Free-music web radio ([Dogmazic](https://play.dogmazic.net/)). Track selection, mixing, voice, encoding and publishing run on a Raspberry Pi 5 in Los Angeles.
 
-**Listen (HLS)** : `https://freetechnoradio.tech/index.m3u8`
+The associated YouTube stream shows the Mont Serein webcam, analysed at 1 frame/s (OpenCV MOG2, YOLO11s ONNX). If the webcam HLS playlist stops, the stream switches to Cannes.
 
-Watcher **v0.6.48**.
+Watcher v0.6.48.
 
 ## Listen
 
 | Role | URL / file |
 | --- | --- |
-| Audio (directories, VLC) | `https://freetechnoradio.tech/index.m3u8` |
-| Browser listen page | [freetechnoradio.tech](https://freetechnoradio.tech/) (same URL; browsers get the player page via `Accept: text/html`) |
+| HLS audio (directories, VLC) | `https://freetechnoradio.tech/index.m3u8` |
+| Player page | [freetechnoradio.tech](https://freetechnoradio.tech/) (same URL, served on `Accept: text/html`) |
 | Site | [watch.freetechnoradio.tech](https://watch.freetechnoradio.tech/) |
 | YouTube | id in `data/direct.json` · [channel](https://www.youtube.com/channel/UCvN0sNcj5JM9tklIkAlGi7g) |
-| Dogmazic playlist | [play.dogmazic.net …4803](https://play.dogmazic.net/playlist.php?action=show_playlist&playlist_id=4803) · sync: `scripts/dogmazic_playlist.py --verifie` |
+| Dogmazic playlist | [no. 4803](https://play.dogmazic.net/playlist.php?action=show_playlist&playlist_id=4803) · sync: `scripts/dogmazic_playlist.py --verifie` |
+
 ## Development
 
 Mac:
@@ -29,7 +30,7 @@ uv pip install --python .venv/bin/python -r requirements-export.txt
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`models/yolo11s.onnx` is in the repo. The Pi never installs PyTorch.
+`models/yolo11s.onnx` is committed; PyTorch is not installed on the Pi.
 
 Pi:
 
@@ -37,18 +38,18 @@ Pi:
 ssh ventoux 'bash -s' < scripts/pi_install.sh
 ```
 
-Deploy: `.venv/bin/python -m scripts.deploie` (watch) · `--flux` when `watcher/stream.py` or the radio server changes (≥ 1 h between `--flux`, or `--quand-meme`).
+Deploy: `.venv/bin/python -m scripts.deploie`. Add `--flux` when `watcher/stream.py` or the radio server has changed; two `--flux` runs must be at least 1 h apart unless `--quand-meme` is passed.
 
-The radio page reads `data/release.json` for the displayed version, HLS URL (`stream`), player URL (`player`), and links (repo, site): bump it in git without restarting the stream on the Pi.
+`data/release.json` gives the radio page its displayed version, HLS URL (`stream`), player URL (`player`) and links. Changing it in git does not require restarting the stream.
 
 ## Radio HTTPS
 
-- Server: `watcher/radio_serveur.py`, port **8767**, segments in `data/radio/`.
-- Public URL: `config/radio_public.env` or `radio.public_url` → `data/radio.json`.
-- Stable host: **freetechnoradio.tech** (`radio.tunnel_hostname`); the former host freetechnoradio.benoit-prieur.fr is served by the same tunnel, Cloudflare tunnel `ventoux-radio`, unit `ventoux-radio-tunnel`.
-- Tunnel setup: see git history and `config/cloudflared-radio.yml.example`. Token in `config/radio_tunnel.token` (not in git).
+- Server: `watcher/radio_serveur.py`, port 8767, segments in `data/radio/`.
+- Public URL: `config/radio_public.env` or `radio.public_url`, written to `data/radio.json`.
+- Host: `freetechnoradio.tech` (`radio.tunnel_hostname`), through Cloudflare tunnel `ventoux-radio` (unit `ventoux-radio-tunnel`). The former host `freetechnoradio.benoit-prieur.fr` uses the same tunnel.
+- Recreating the tunnel: `config/cloudflared-radio.yml.example` and git history. Token in `config/radio_tunnel.token` (not in git).
 
-## Elsewhere
+## See also
 
 [`infra.md`](infra.md) · [`incidents.md`](incidents.md) · [`plan.md`](plan.md)
 
