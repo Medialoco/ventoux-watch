@@ -2,6 +2,89 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-05T06-13-51Z-motion-11859",
+      "t": "2026-12-05T06:13:51Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-05T06-13-51Z-motion-11859.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3872,
+          "area_grow": 0.47,
+          "clipped": false,
+          "shade": 1.309,
+          "kept": 0.694,
+          "area_ratio": 0.00056,
+          "duration_s": 31.0,
+          "frames": 31,
+          "width_m": 9.2,
+          "height_m": 10.4,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.021,
+          "seen_as": []
+        },
+        "box": [
+          0.0203,
+          0.5778,
+          0.1125,
+          0.225
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T06-13-51Z-motion-11859.jpg"
+    },
+    {
+      "id": "2026-12-05T06-12-07Z-missed-11858",
+      "t": "2026-12-05T06:12:07Z",
+      "type": "missed",
+      "label": "Tache trop large",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-05T06-12-07Z-missed-11858.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Environ 23 m au sol. Rien ne roule et ne marche à cette taille : de la lumière ou de l'ombre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0613,
+          "area_grow": 0.5,
+          "clipped": false,
+          "shade": 1.268,
+          "kept": 0.554,
+          "area_ratio": 0.00052,
+          "duration_s": 19.0,
+          "frames": 20,
+          "width_m": 23.3,
+          "height_m": 18.6,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.73,
+          "drift_rate": 0.003,
+          "seen_as": []
+        },
+        "refused": "oversized",
+        "box": [
+          0.0078,
+          0.5333,
+          0.0547,
+          0.0778
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T06-12-07Z-missed-11858.jpg"
+    },
+    {
       "id": "2026-12-05T06-04-07Z-cycle-11856",
       "t": "2026-12-05T06:04:07Z",
       "type": "cycle",
@@ -882803,48 +882886,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-05T06-48-18Z-motion-5671.jpg"
-    },
-    {
-      "id": "2026-11-05T06-10-11Z-missed-5670",
-      "t": "2026-11-05T06:10:11Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-05T06-10-11Z-missed-5670.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.7534,
-          "area_grow": 12.69,
-          "clipped": false,
-          "shade": 1.495,
-          "kept": 0.357,
-          "area_ratio": 0.00573,
-          "duration_s": 21.4,
-          "frames": 15,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.118,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.1766,
-          0.725,
-          0.2953,
-          0.15
-        ]
-      },
-      "closeup": "data/closeups/2026-11-05T06-10-11Z-missed-5670.jpg"
     }
   ]
 }
