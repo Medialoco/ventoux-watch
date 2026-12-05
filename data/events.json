@@ -2,6 +2,148 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-05T07-14-59Z-motion-11871",
+      "t": "2026-12-05T07:14:59Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-05T07-14-59Z-motion-11871.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "twilight",
+        "weather": "peu nuageux",
+        "context": "au crépuscule, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3066,
+          "area_grow": 74.21,
+          "clipped": false,
+          "shade": 0.774,
+          "kept": 0.378,
+          "area_ratio": 0.03189,
+          "duration_s": 27.0,
+          "frames": 28,
+          "width_m": 3.1,
+          "height_m": 4.2,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.048,
+          "seen_as": []
+        },
+        "box": [
+          0.075,
+          0.7222,
+          0.1,
+          0.2417
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T07-14-59Z-motion-11871.jpg"
+    },
+    {
+      "id": "2026-12-05T07-08-29Z-motion-11870",
+      "t": "2026-12-05T07:08:29Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-05T07-08-29Z-motion-11870.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "twilight",
+        "weather": "peu nuageux",
+        "context": "au crépuscule, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.6695,
+          "area_grow": 1.19,
+          "clipped": false,
+          "shade": 0.883,
+          "kept": 0.36,
+          "area_ratio": 0.00488,
+          "duration_s": 9.0,
+          "frames": 10,
+          "width_m": 3.4,
+          "height_m": 2.3,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.39,
+          "drift_rate": 0.58,
+          "seen_as": []
+        },
+        "box": [
+          0.4109,
+          0.825,
+          0.1234,
+          0.1472
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T07-08-29Z-motion-11870.jpg"
+    },
+    {
+      "id": "2026-12-05T07-08-25Z-cycle-11868",
+      "t": "2026-12-05T07:08:25Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "roundabout",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-05T07-08-25Z-cycle-11868.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 1.9,
+        "period": "twilight",
+        "weather": "peu nuageux",
+        "context": "au crépuscule, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0665,
+          "area_grow": 2.29,
+          "clipped": false,
+          "shade": 0.916,
+          "kept": 0.429,
+          "area_ratio": 0.00389,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 1.9,
+          "height_m": 2.1,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.4,
+          "drift_rate": 1.397,
+          "seen_as": []
+        },
+        "surface": "island",
+        "box": [
+          0.2703,
+          0.7556,
+          0.0437,
+          0.0889
+        ],
+        "trace": [
+          [
+            1796454504.18,
+            0.3406,
+            0.7722,
+            0.0359,
+            0.0472
+          ],
+          [
+            1796454505.18,
+            0.2703,
+            0.7556,
+            0.0437,
+            0.0889
+          ]
+        ],
+        "count": 2,
+        "since": "2026-12-05T07:08:25Z"
+      },
+      "closeup": "data/closeups/2026-12-05T07-08-25Z-cycle-11868.jpg"
+    },
+    {
       "id": "2026-12-05T06-39-15Z-cycle-11867",
       "t": "2026-12-05T06:39:15Z",
       "type": "cycle",
@@ -883166,131 +883308,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-05T07-49-42Z-vehicle-5674.jpg"
-    },
-    {
-      "id": "2026-11-05T06-50-49Z-missed-5673",
-      "t": "2026-11-05T06:50:49Z",
-      "type": "missed",
-      "label": "Masse dans le ciel",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-05T06-50-49Z-missed-5673.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Trop large pour un avion. Nuage, ou changement de lumière.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1797,
-          "area_grow": 160.0,
-          "clipped": false,
-          "shade": 1.604,
-          "kept": 0.199,
-          "area_ratio": 0.025,
-          "duration_s": 19.3,
-          "frames": 10,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.042,
-          "seen_as": []
-        },
-        "refused": "sky_mass",
-        "box": [
-          0.375,
-          0.2056,
-          0.1406,
-          0.1778
-        ]
-      },
-      "closeup": "data/closeups/2026-11-05T06-50-49Z-missed-5673.jpg"
-    },
-    {
-      "id": "2026-11-05T06-49-36Z-missed-5672",
-      "t": "2026-11-05T06:49:36Z",
-      "type": "missed",
-      "label": "Véhicule non nommé",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-05T06-49-36Z-missed-5672.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.4625,
-          "area_grow": 77.19,
-          "clipped": false,
-          "shade": 1.25,
-          "kept": 0.317,
-          "area_ratio": 0.0402,
-          "duration_s": 22.8,
-          "frames": 12,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.141,
-          "seen_as": []
-        },
-        "refused": "unnamed_vehicle",
-        "box": [
-          0.6281,
-          0.6806,
-          0.1359,
-          0.0722
-        ]
-      },
-      "closeup": "data/closeups/2026-11-05T06-49-36Z-missed-5672.jpg"
-    },
-    {
-      "id": "2026-11-05T06-48-18Z-motion-5671",
-      "t": "2026-11-05T06:48:18Z",
-      "type": "motion",
-      "label": "Mouvement détecté",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-05T06-48-18Z-motion-5671.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1669,
-          "area_grow": 1.2,
-          "clipped": false,
-          "shade": 1.113,
-          "kept": 1.0,
-          "area_ratio": 0.00067,
-          "duration_s": 1.8,
-          "frames": 2,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 3.202,
-          "seen_as": []
-        },
-        "box": [
-          0.6156,
-          0.8667,
-          0.0219,
-          0.0306
-        ]
-      },
-      "closeup": "data/closeups/2026-11-05T06-48-18Z-motion-5671.jpg"
     }
   ]
 }
