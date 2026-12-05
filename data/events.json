@@ -2,6 +2,164 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-05T06-21-56Z-cycle-11862",
+      "t": "2026-12-05T06:21:56Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-05T06-21-56Z-cycle-11862.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0395,
+          "area_grow": 0.92,
+          "clipped": false,
+          "shade": 0.691,
+          "kept": 0.0,
+          "area_ratio": 0.00048,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 1.7,
+          "height_m": 4.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 3.214,
+          "seen_as": []
+        },
+        "surface": "parking",
+        "box": [
+          0.0531,
+          0.7056,
+          0.0109,
+          0.0472
+        ],
+        "trace": [
+          [
+            1796451715.19,
+            0.0531,
+            0.7056,
+            0.0109,
+            0.0472
+          ],
+          [
+            1796451716.19,
+            0.0125,
+            0.7278,
+            0.0172,
+            0.0278
+          ]
+        ],
+        "count": 2,
+        "since": "2026-12-05T06:21:56Z"
+      },
+      "closeup": "data/closeups/2026-12-05T06-21-56Z-cycle-11862.jpg"
+    },
+    {
+      "id": "2026-12-05T06-18-25Z-cycle-11861",
+      "t": "2026-12-05T06:18:25Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-05T06-18-25Z-cycle-11861.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0112,
+          "area_grow": 1.92,
+          "clipped": false,
+          "shade": 1.195,
+          "kept": 0.72,
+          "area_ratio": 0.002,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 8.2,
+          "height_m": 9.4,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.285,
+          "seen_as": []
+        },
+        "surface": "path",
+        "box": [
+          0.0156,
+          0.6278,
+          0.0312,
+          0.0639
+        ],
+        "trace": [
+          [
+            1796451504.19,
+            0.0203,
+            0.6278,
+            0.025,
+            0.0417
+          ],
+          [
+            1796451505.19,
+            0.0156,
+            0.6278,
+            0.0312,
+            0.0639
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T06-18-25Z-cycle-11861.jpg"
+    },
+    {
+      "id": "2026-12-05T06-18-23Z-missed-11860",
+      "t": "2026-12-05T06:18:23Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-05T06-18-23Z-missed-11860.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0648,
+          "area_grow": 2.19,
+          "clipped": false,
+          "shade": 1.07,
+          "kept": 0.64,
+          "area_ratio": 0.00109,
+          "duration_s": 4.0,
+          "frames": 5,
+          "width_m": 3.0,
+          "height_m": 1.5,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.43,
+          "drift_rate": 0.093,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.2656,
+          0.7611,
+          0.0625,
+          0.0556
+        ]
+      },
+      "closeup": "data/closeups/2026-12-05T06-18-23Z-missed-11860.jpg"
+    },
+    {
       "id": "2026-12-05T06-13-51Z-motion-11859",
       "t": "2026-12-05T06:13:51Z",
       "type": "motion",
