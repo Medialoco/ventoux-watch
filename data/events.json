@@ -2,6 +2,405 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-07T07-53-15Z-missed-15464",
+      "t": "2026-12-07T07:53:15Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-07T07-53-15Z-missed-15464.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3739,
+          "area_grow": 5.21,
+          "clipped": false,
+          "shade": 0.76,
+          "kept": 0.242,
+          "area_ratio": 0.00273,
+          "duration_s": 21.0,
+          "frames": 21,
+          "width_m": 2.5,
+          "height_m": 3.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.128,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.075,
+          0.7472,
+          0.0594,
+          0.125
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-53-15Z-missed-15464.jpg"
+    },
+    {
+      "id": "2026-12-07T07-53-09Z-vehicle-15463",
+      "t": "2026-12-07T07:53:09Z",
+      "type": "vehicle",
+      "label": "Voiture noire",
+      "zone": "roundabout",
+      "confidence": 0.851,
+      "thumb": "data/thumbs/2026-12-07T07-53-09Z-vehicle-15463.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 2.4,
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.1808,
+          "area_grow": 0.85,
+          "clipped": false,
+          "shade": 0.76,
+          "kept": 0.305,
+          "area_ratio": 0.0097,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 2.4,
+          "height_m": 2.9,
+          "width_named_m": 2.3,
+          "height_named_m": 2.6,
+          "rise_ms": 0.0,
+          "drift_rate": 0.727,
+          "seen_as": [
+            "truck 0.85 sur 70%"
+          ]
+        },
+        "surface": "roundabout",
+        "box": [
+          0.0962,
+          0.7656,
+          0.082,
+          0.1624
+        ],
+        "trace": [
+          [
+            1796629986.93,
+            0.1,
+            0.7861,
+            0.0719,
+            0.1583
+          ],
+          [
+            1796629987.93,
+            0.1359,
+            0.8361,
+            0.1031,
+            0.1639
+          ],
+          [
+            1796629988.93,
+            0.1437,
+            0.8833,
+            0.1688,
+            0.1167
+          ],
+          [
+            1796629989.93,
+            0.2203,
+            0.9278,
+            0.1344,
+            0.0722
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-53-09Z-vehicle-15463.jpg"
+    },
+    {
+      "id": "2026-12-07T07-52-33Z-vehicle-15462",
+      "t": "2026-12-07T07:52:33Z",
+      "type": "vehicle",
+      "label": "Camion gris",
+      "zone": "roundabout",
+      "confidence": 0.852,
+      "thumb": "data/thumbs/2026-12-07T07-52-33Z-vehicle-15462.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 7.5,
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.1629,
+          "area_grow": 0.34,
+          "clipped": true,
+          "shade": 1.165,
+          "kept": 0.422,
+          "area_ratio": 0.0009,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 7.5,
+          "height_m": 3.4,
+          "width_named_m": 7.4,
+          "height_named_m": 3.2,
+          "rise_ms": 0.0,
+          "drift_rate": 0.104,
+          "seen_as": [
+            "truck 0.85 sur 94%"
+          ]
+        },
+        "surface": "roundabout",
+        "box": [
+          0.0423,
+          0.7593,
+          0.3373,
+          0.2407
+        ],
+        "trace": [
+          [
+            1796629950.93,
+            0.0,
+            0.8,
+            0.0266,
+            0.1
+          ],
+          [
+            1796629951.93,
+            0.0,
+            0.7472,
+            0.1422,
+            0.2444
+          ],
+          [
+            1796629952.93,
+            0.0766,
+            0.7861,
+            0.2672,
+            0.2139
+          ],
+          [
+            1796629953.93,
+            0.0781,
+            0.9778,
+            0.0406,
+            0.0222
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-52-33Z-vehicle-15462.jpg"
+    },
+    {
+      "id": "2026-12-07T07-49-05Z-motion-15461",
+      "t": "2026-12-07T07:49:05Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "roundabout",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-07T07-49-05Z-motion-15461.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2042,
+          "area_grow": 7.8,
+          "clipped": false,
+          "shade": 0.787,
+          "kept": 0.286,
+          "area_ratio": 0.00474,
+          "duration_s": 4.0,
+          "frames": 5,
+          "width_m": 6.7,
+          "height_m": 4.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.55,
+          "drift_rate": 0.614,
+          "seen_as": []
+        },
+        "box": [
+          0.0375,
+          0.7222,
+          0.0813,
+          0.0861
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-49-05Z-motion-15461.jpg"
+    },
+    {
+      "id": "2026-12-07T07-48-58Z-vehicle-15460",
+      "t": "2026-12-07T07:48:58Z",
+      "type": "vehicle",
+      "label": "Voiture rouge",
+      "zone": "other",
+      "confidence": 0.923,
+      "thumb": "data/thumbs/2026-12-07T07-48-58Z-vehicle-15460.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 3.5,
+        "height_m": 1.6,
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.5,
+          "area_grow": 3.68,
+          "clipped": true,
+          "shade": 0.656,
+          "kept": 0.262,
+          "area_ratio": 0.01404,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 3.5,
+          "height_m": 1.6,
+          "width_named_m": 3.3,
+          "height_named_m": 1.6,
+          "rise_ms": 0.59,
+          "drift_rate": 1.149,
+          "seen_as": [
+            "car 0.92 sur 90%"
+          ]
+        },
+        "surface": "roundabout",
+        "box": [
+          0.4809,
+          0.8748,
+          0.16,
+          0.1252
+        ],
+        "trace": [
+          [
+            1796629735.93,
+            0.9141,
+            0.9556,
+            0.0859,
+            0.0444
+          ],
+          [
+            1796629736.93,
+            0.6562,
+            0.9417,
+            0.1453,
+            0.0583
+          ],
+          [
+            1796629737.93,
+            0.4906,
+            0.8889,
+            0.1344,
+            0.1111
+          ],
+          [
+            1796629738.93,
+            0.4109,
+            0.8361,
+            0.1031,
+            0.1361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-48-58Z-vehicle-15460.jpg"
+    },
+    {
+      "id": "2026-12-07T07-47-35Z-vehicle-15459",
+      "t": "2026-12-07T07:47:35Z",
+      "type": "vehicle",
+      "label": "Voiture grise",
+      "zone": "road",
+      "confidence": 0.654,
+      "thumb": "data/thumbs/2026-12-07T07-47-35Z-vehicle-15459.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.2138,
+          "area_grow": 1.57,
+          "clipped": false,
+          "shade": 0.88,
+          "kept": 0.314,
+          "area_ratio": 0.00076,
+          "duration_s": 6.0,
+          "frames": 7,
+          "width_m": 5.6,
+          "height_m": 4.2,
+          "width_named_m": 6.1,
+          "height_named_m": 4.4,
+          "rise_ms": 1.57,
+          "drift_rate": 0.649,
+          "seen_as": [
+            "truck 0.65 sur 73%"
+          ]
+        },
+        "box": [
+          0.1412,
+          0.6732,
+          0.052,
+          0.0676
+        ],
+        "trace": [
+          [
+            1796629649.93,
+            0.2094,
+            0.7167,
+            0.0219,
+            0.0222
+          ],
+          [
+            1796629650.93,
+            0.1406,
+            0.6833,
+            0.0437,
+            0.0583
+          ],
+          [
+            1796629651.93,
+            0.0984,
+            0.6528,
+            0.0344,
+            0.0444
+          ],
+          [
+            1796629652.93,
+            0.075,
+            0.6278,
+            0.025,
+            0.0389
+          ],
+          [
+            1796629653.93,
+            0.0594,
+            0.6111,
+            0.0172,
+            0.0278
+          ],
+          [
+            1796629654.93,
+            0.0281,
+            0.5889,
+            0.0328,
+            0.0333
+          ],
+          [
+            1796629655.93,
+            0.0344,
+            0.5861,
+            0.0172,
+            0.0444
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-07T07-47-35Z-vehicle-15459.jpg"
+    },
+    {
       "id": "2026-12-07T07-36-46Z-vehicle-15458",
       "t": "2026-12-07T07:36:46Z",
       "type": "vehicle",
@@ -1147962,201 +1148361,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-07T07-59-14Z-vehicle-348.jpg"
-    },
-    {
-      "id": "2026-11-07T07-50-36Z-vehicle-346",
-      "t": "2026-11-07T07:50:36Z",
-      "type": "vehicle",
-      "label": "Voiture blanche",
-      "zone": "road",
-      "confidence": 0.803,
-      "thumb": "data/thumbs/2026-11-07T07-50-36Z-vehicle-346.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 3.9,
-        "height_m": 1.2,
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": true,
-          "shade": 1.206,
-          "kept": 0.317,
-          "area_ratio": 0.01224,
-          "duration_s": 0.0,
-          "frames": 1,
-          "width_m": 3.9,
-          "height_m": 1.2,
-          "width_named_m": 3.7,
-          "height_named_m": 1.1,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": [
-            "car 0.80 sur 91%"
-          ]
-        },
-        "surface": "roundabout",
-        "box": [
-          0.2654,
-          0.9076,
-          0.1827,
-          0.0924
-        ],
-        "count": 2,
-        "since": "2026-11-07T07:50:36Z"
-      },
-      "closeup": "data/closeups/2026-11-07T07-50-36Z-vehicle-346.jpg"
-    },
-    {
-      "id": "2026-11-07T07-50-27Z-vehicle-345",
-      "t": "2026-11-07T07:50:27Z",
-      "type": "vehicle",
-      "label": "Camion",
-      "zone": "other",
-      "confidence": 0.703,
-      "thumb": "data/thumbs/2026-11-07T07-50-27Z-vehicle-345.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 6.9,
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.0439,
-          "area_grow": 1.61,
-          "clipped": false,
-          "shade": 0.959,
-          "kept": 0.111,
-          "area_ratio": 0.00085,
-          "duration_s": 4.0,
-          "frames": 4,
-          "width_m": 6.9,
-          "height_m": 8.0,
-          "width_named_m": 6.4,
-          "height_named_m": 7.2,
-          "rise_ms": 0.0,
-          "drift_rate": 0.276,
-          "seen_as": [
-            "bus 0.70 sur 66%"
-          ]
-        },
-        "box": [
-          0.0471,
-          0.6083,
-          0.0213,
-          0.0427
-        ],
-        "trace": [
-          [
-            1794037823.5,
-            0.025,
-            0.5778,
-            0.0172,
-            0.0306
-          ],
-          [
-            1794037825.5,
-            0.0328,
-            0.5861,
-            0.0187,
-            0.0361
-          ],
-          [
-            1794037826.5,
-            0.0375,
-            0.6,
-            0.0234,
-            0.0361
-          ],
-          [
-            1794037827.5,
-            0.0484,
-            0.6083,
-            0.0203,
-            0.0417
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-07T07-50-27Z-vehicle-345.jpg"
-    },
-    {
-      "id": "2026-11-07T07-38-19Z-vehicle-344",
-      "t": "2026-11-07T07:38:19Z",
-      "type": "vehicle",
-      "label": "Voiture bleue",
-      "zone": "road",
-      "confidence": 0.565,
-      "thumb": "data/thumbs/2026-11-07T07-38-19Z-vehicle-344.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 3.9,
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.1408,
-          "area_grow": 5.38,
-          "clipped": false,
-          "shade": 0.831,
-          "kept": 0.385,
-          "area_ratio": 0.01449,
-          "duration_s": 3.0,
-          "frames": 4,
-          "width_m": 3.9,
-          "height_m": 3.3,
-          "width_named_m": 3.1,
-          "height_named_m": 3.3,
-          "rise_ms": 0.0,
-          "drift_rate": 0.159,
-          "seen_as": [
-            "car 0.57 sur 55%",
-            "car 0.37 sur 0%"
-          ]
-        },
-        "surface": "island",
-        "box": [
-          0.0861,
-          0.7235,
-          0.084,
-          0.1576
-        ],
-        "trace": [
-          [
-            1794037096.5,
-            0.0625,
-            0.6472,
-            0.0422,
-            0.0639
-          ],
-          [
-            1794037097.5,
-            0.0734,
-            0.6667,
-            0.05,
-            0.075
-          ],
-          [
-            1794037098.5,
-            0.0625,
-            0.6972,
-            0.075,
-            0.0972
-          ],
-          [
-            1794037099.5,
-            0.0703,
-            0.7417,
-            0.0984,
-            0.1472
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-07T07-38-19Z-vehicle-344.jpg"
     }
   ]
 }
