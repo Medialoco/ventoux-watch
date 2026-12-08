@@ -2,6 +2,154 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-08T05-51-44Z-vehicle-15743",
+      "t": "2026-12-08T05:51:44Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "roundabout",
+      "confidence": 0.63,
+      "thumb": "data/thumbs/2026-12-08T05-51-44Z-vehicle-15743.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 2.7,
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.0302,
+          "area_grow": 0.04,
+          "clipped": true,
+          "shade": 0.795,
+          "kept": 0.483,
+          "area_ratio": 0.00049,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 2.7,
+          "height_m": 3.5,
+          "width_named_m": 2.9,
+          "height_named_m": 3.2,
+          "rise_ms": 0.0,
+          "drift_rate": 0.118,
+          "seen_as": [
+            "truck 0.63 sur 60%"
+          ]
+        },
+        "surface": "roundabout",
+        "box": [
+          0.0,
+          0.7457,
+          0.0713,
+          0.1576
+        ],
+        "trace": [
+          [
+            1796709101.93,
+            0.0,
+            0.7611,
+            0.075,
+            0.1722
+          ],
+          [
+            1796709102.93,
+            0.0594,
+            0.8167,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796709103.93,
+            0.0594,
+            0.8167,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796709104.93,
+            0.0594,
+            0.8167,
+            0.0125,
+            0.0389
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T05-51-44Z-vehicle-15743.jpg"
+    },
+    {
+      "id": "2026-12-08T05-41-43Z-person-15742",
+      "t": "2026-12-08T05:41:43Z",
+      "type": "person",
+      "label": "Piéton",
+      "zone": "other",
+      "confidence": 0.867,
+      "thumb": "data/thumbs/2026-12-08T05-41-43Z-person-15742.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.0293,
+          "area_grow": 0.59,
+          "clipped": false,
+          "shade": 0.897,
+          "kept": 0.333,
+          "area_ratio": 0.0014,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 2.6,
+          "height_m": 2.7,
+          "width_named_m": 0.6,
+          "height_named_m": 1.4,
+          "rise_ms": 0.11,
+          "drift_rate": 0.372,
+          "seen_as": [
+            "person 0.87 sur 8%",
+            "person 0.81 sur 23%"
+          ]
+        },
+        "surface": "path",
+        "box": [
+          0.4725,
+          0.6997,
+          0.0087,
+          0.0367
+        ],
+        "trace": [
+          [
+            1796708500.93,
+            0.4734,
+            0.6806,
+            0.0359,
+            0.0667
+          ],
+          [
+            1796708501.93,
+            0.4672,
+            0.6778,
+            0.025,
+            0.0528
+          ],
+          [
+            1796708502.93,
+            0.4594,
+            0.6722,
+            0.0344,
+            0.0611
+          ],
+          [
+            1796708503.93,
+            0.4531,
+            0.6722,
+            0.0266,
+            0.0528
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T05-41-43Z-person-15742.jpg"
+    },
+    {
       "id": "2026-12-08T05-41-17Z-person-15740",
       "t": "2026-12-08T05:41:17Z",
       "type": "person",
