@@ -2,6 +2,228 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-08T11-53-20Z-motion-15813",
+      "t": "2026-12-08T11:53:29Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "other",
+      "confidence": 0.804,
+      "thumb": "data/thumbs/2026-12-08T11-53-20Z-motion-15813.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 4.1,
+        "height_m": 1.0,
+        "period": "day",
+        "weather": "ciel dégagé",
+        "context": "de jour, ciel dégagé",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.0265,
+          "area_grow": 14.73,
+          "clipped": true,
+          "shade": 0.714,
+          "kept": 0.271,
+          "area_ratio": 0.01074,
+          "duration_s": 4.0,
+          "frames": 5,
+          "width_m": 4.1,
+          "height_m": 1.0,
+          "width_named_m": 4.0,
+          "height_named_m": 1.0,
+          "rise_ms": 0.19,
+          "drift_rate": 0.011,
+          "seen_as": [
+            "car 0.80 sur 95%"
+          ]
+        },
+        "surface": "road",
+        "box": [
+          0.516,
+          0.9221,
+          0.1967,
+          0.0779
+        ],
+        "trace": [
+          [
+            1796730805.49,
+            0.5953,
+            0.9833,
+            0.0437,
+            0.0167
+          ],
+          [
+            1796730806.49,
+            0.5375,
+            0.9306,
+            0.1547,
+            0.0694
+          ],
+          [
+            1796730807.49,
+            0.5375,
+            0.9306,
+            0.1547,
+            0.0694
+          ],
+          [
+            1796730808.49,
+            0.5375,
+            0.9306,
+            0.1547,
+            0.0694
+          ],
+          [
+            1796730809.49,
+            0.5375,
+            0.9306,
+            0.1547,
+            0.0694
+          ]
+        ],
+        "count": 2,
+        "since": "2026-12-08T11:53:20Z"
+      },
+      "closeup": "data/closeups/2026-12-08T11-53-20Z-motion-15813.jpg"
+    },
+    {
+      "id": "2026-12-08T11-52-36Z-cycle-15812",
+      "t": "2026-12-08T11:52:36Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "roundabout",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-08T11-52-36Z-cycle-15812.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 0.7,
+        "period": "day",
+        "weather": "ciel dégagé",
+        "context": "de jour, ciel dégagé",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0526,
+          "area_grow": 1.71,
+          "clipped": false,
+          "shade": 1.088,
+          "kept": 0.778,
+          "area_ratio": 0.00073,
+          "duration_s": 2.0,
+          "frames": 3,
+          "width_m": 0.7,
+          "height_m": 0.7,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.731,
+          "seen_as": []
+        },
+        "surface": "roundabout",
+        "box": [
+          0.0688,
+          0.9194,
+          0.0203,
+          0.0361
+        ],
+        "trace": [
+          [
+            1796730754.49,
+            0.0422,
+            0.8806,
+            0.0172,
+            0.025
+          ],
+          [
+            1796730755.49,
+            0.0688,
+            0.9194,
+            0.0203,
+            0.0361
+          ],
+          [
+            1796730756.49,
+            0.0688,
+            0.9194,
+            0.0203,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T11-52-36Z-cycle-15812.jpg"
+    },
+    {
+      "id": "2026-12-08T11-52-33Z-vehicle-15811",
+      "t": "2026-12-08T11:52:33Z",
+      "type": "vehicle",
+      "label": "Voiture blanche",
+      "zone": "road",
+      "confidence": 0.667,
+      "thumb": "data/thumbs/2026-12-08T11-52-33Z-vehicle-15811.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "ciel dégagé",
+        "context": "de jour, ciel dégagé",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.1622,
+          "area_grow": 7.12,
+          "clipped": false,
+          "shade": 0.901,
+          "kept": 0.59,
+          "area_ratio": 0.03411,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 10.5,
+          "height_m": 5.2,
+          "width_named_m": 4.0,
+          "height_named_m": 5.6,
+          "rise_ms": 0.0,
+          "drift_rate": 0.213,
+          "seen_as": [
+            "truck 0.67 sur 31%"
+          ]
+        },
+        "surface": "road",
+        "box": [
+          0.07,
+          0.6832,
+          0.0413,
+          0.1031
+        ],
+        "trace": [
+          [
+            1796730750.49,
+            0.0312,
+            0.6722,
+            0.0719,
+            0.0667
+          ],
+          [
+            1796730751.49,
+            0.0109,
+            0.6944,
+            0.0969,
+            0.0861
+          ],
+          [
+            1796730752.49,
+            0.0,
+            0.7278,
+            0.1266,
+            0.1111
+          ],
+          [
+            1796730753.49,
+            0.0,
+            0.7806,
+            0.2047,
+            0.1667
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T11-52-33Z-vehicle-15811.jpg"
+    },
+    {
       "id": "2026-12-08T11-39-36Z-vehicle-15809",
       "t": "2026-12-08T11:39:36Z",
       "type": "vehicle",
@@ -1126823,325 +1127045,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-08T12-01-36Z-missed-1022.jpg"
-    },
-    {
-      "id": "2026-11-08T11-52-56Z-vehicle-1021",
-      "t": "2026-11-08T11:52:56Z",
-      "type": "vehicle",
-      "label": "Voiture",
-      "zone": "road",
-      "confidence": 0.896,
-      "thumb": "data/thumbs/2026-11-08T11-52-56Z-vehicle-1021.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 3.7,
-        "height_m": 1.2,
-        "period": "day",
-        "weather": "brouillard",
-        "context": "de jour, brouillard",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": true,
-          "shade": 1.206,
-          "kept": 0.336,
-          "area_ratio": 0.0112,
-          "duration_s": 0.0,
-          "frames": 1,
-          "width_m": 3.7,
-          "height_m": 1.2,
-          "width_named_m": 3.7,
-          "height_named_m": 1.2,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": [
-            "car 0.90 sur 97%",
-            "airplane 0.70 sur 0%"
-          ]
-        },
-        "surface": "roundabout",
-        "box": [
-          0.2523,
-          0.9063,
-          0.1793,
-          0.0937
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T11-52-56Z-vehicle-1021.jpg"
-    },
-    {
-      "id": "2026-11-08T11-47-43Z-missed-1020",
-      "t": "2026-11-08T11:47:43Z",
-      "type": "missed",
-      "label": "Véhicule non nommé",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-08T11-47-43Z-missed-1020.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "day",
-        "weather": "brouillard",
-        "context": "de jour, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1348,
-          "area_grow": 1.97,
-          "clipped": false,
-          "shade": 1.035,
-          "kept": 0.125,
-          "area_ratio": 0.00082,
-          "duration_s": 6.0,
-          "frames": 7,
-          "width_m": 5.8,
-          "height_m": 3.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.277,
-          "seen_as": []
-        },
-        "refused": "unnamed_vehicle",
-        "box": [
-          0.0359,
-          0.7389,
-          0.0547,
-          0.05
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T11-47-43Z-missed-1020.jpg"
-    },
-    {
-      "id": "2026-11-08T11-45-06Z-motion-1019",
-      "t": "2026-11-08T11:45:06Z",
-      "type": "motion",
-      "label": "Mouvement détecté",
-      "zone": "other",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-08T11-45-06Z-motion-1019.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "day",
-        "weather": "brouillard",
-        "context": "de jour, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1064,
-          "area_grow": 0.48,
-          "clipped": false,
-          "shade": 1.125,
-          "kept": 0.7,
-          "area_ratio": 0.00042,
-          "duration_s": 6.0,
-          "frames": 7,
-          "width_m": 6.2,
-          "height_m": 3.1,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.582,
-          "seen_as": []
-        },
-        "box": [
-          0.9625,
-          0.4917,
-          0.0312,
-          0.0278
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T11-45-06Z-motion-1019.jpg"
-    },
-    {
-      "id": "2026-11-08T11-42-09Z-vehicle-1018",
-      "t": "2026-11-08T11:42:09Z",
-      "type": "vehicle",
-      "label": "Voiture",
-      "zone": "other",
-      "confidence": 0.853,
-      "thumb": "data/thumbs/2026-11-08T11-42-09Z-vehicle-1018.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 3.2,
-        "height_m": 2.4,
-        "period": "day",
-        "weather": "brouillard",
-        "context": "de jour, brouillard",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.5491,
-          "area_grow": 0.76,
-          "clipped": true,
-          "shade": 1.096,
-          "kept": 0.273,
-          "area_ratio": 0.00907,
-          "duration_s": 9.0,
-          "frames": 10,
-          "width_m": 3.2,
-          "height_m": 2.4,
-          "width_named_m": 3.3,
-          "height_named_m": 1.8,
-          "rise_ms": 0.21,
-          "drift_rate": 0.471,
-          "seen_as": [
-            "car 0.85 sur 69%",
-            "airplane 0.31 sur 0%"
-          ]
-        },
-        "surface": "roundabout",
-        "box": [
-          0.4012,
-          0.8265,
-          0.1507,
-          0.147
-        ],
-        "trace": [
-          [
-            1794138120.0,
-            0.85,
-            0.9194,
-            0.1484,
-            0.0806
-          ],
-          [
-            1794138121.0,
-            0.6906,
-            0.9083,
-            0.1688,
-            0.0917
-          ],
-          [
-            1794138122.0,
-            0.5875,
-            0.9,
-            0.1625,
-            0.1
-          ],
-          [
-            1794138123.0,
-            0.5406,
-            0.8944,
-            0.1531,
-            0.1056
-          ],
-          [
-            1794138124.0,
-            0.5125,
-            0.8861,
-            0.15,
-            0.1139
-          ],
-          [
-            1794138125.0,
-            0.4922,
-            0.8722,
-            0.1437,
-            0.1278
-          ],
-          [
-            1794138126.0,
-            0.4609,
-            0.8611,
-            0.1359,
-            0.1389
-          ],
-          [
-            1794138127.0,
-            0.4172,
-            0.8361,
-            0.1203,
-            0.1639
-          ],
-          [
-            1794138128.0,
-            0.3766,
-            0.8167,
-            0.1016,
-            0.125
-          ],
-          [
-            1794138129.0,
-            0.3438,
-            0.7944,
-            0.0859,
-            0.1056
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T11-42-09Z-vehicle-1018.jpg"
-    },
-    {
-      "id": "2026-11-08T11-39-53Z-person-1017",
-      "t": "2026-11-08T11:39:53Z",
-      "type": "person",
-      "label": "Piéton",
-      "zone": "road",
-      "confidence": 0.643,
-      "thumb": "data/thumbs/2026-11-08T11-39-53Z-person-1017.jpg",
-      "clip_url": "",
-      "detail": {
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.0769,
-          "area_grow": 0.59,
-          "clipped": false,
-          "shade": 0.849,
-          "kept": 0.556,
-          "area_ratio": 0.0014,
-          "duration_s": 4.2,
-          "frames": 4,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.392,
-          "seen_as": [
-            "person 0.64 sur 61%"
-          ]
-        },
-        "box": [
-          0.7993,
-          0.6632,
-          0.0307,
-          0.0913
-        ],
-        "trace": [
-          [
-            1794137989.58,
-            0.7797,
-            0.6861,
-            0.0266,
-            0.0889
-          ],
-          [
-            1794137990.69,
-            0.7906,
-            0.675,
-            0.0375,
-            0.0722
-          ],
-          [
-            1794137992.54,
-            0.8234,
-            0.6639,
-            0.0219,
-            0.0833
-          ],
-          [
-            1794137993.78,
-            0.8438,
-            0.6528,
-            0.0219,
-            0.0639
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T11-39-53Z-person-1017.jpg"
     }
   ]
 }
