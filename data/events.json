@@ -2,6 +2,78 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-08T04-56-54Z-vehicle-15721",
+      "t": "2026-12-08T04:56:54Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "roundabout",
+      "confidence": 0.523,
+      "thumb": "data/thumbs/2026-12-08T04-56-54Z-vehicle-15721.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "ciel dégagé",
+        "context": "de nuit, ciel dégagé",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.1835,
+          "area_grow": 0.62,
+          "clipped": false,
+          "shade": 0.928,
+          "kept": 0.278,
+          "area_ratio": 0.00068,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 5.3,
+          "height_m": 4.9,
+          "width_named_m": 5.6,
+          "height_named_m": 4.3,
+          "rise_ms": 2.5,
+          "drift_rate": 1.178,
+          "seen_as": [
+            "truck 0.52 sur 67%"
+          ]
+        },
+        "box": [
+          0.1319,
+          0.6726,
+          0.0467,
+          0.064
+        ],
+        "trace": [
+          [
+            1796705811.93,
+            0.2156,
+            0.725,
+            0.0359,
+            0.0306
+          ],
+          [
+            1796705812.93,
+            0.1328,
+            0.6778,
+            0.0406,
+            0.0667
+          ],
+          [
+            1796705813.93,
+            0.0938,
+            0.6444,
+            0.0281,
+            0.05
+          ],
+          [
+            1796705814.93,
+            0.0703,
+            0.6222,
+            0.0187,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T04-56-54Z-vehicle-15721.jpg"
+    },
+    {
       "id": "2026-12-08T04-16-47Z-cycle-15720",
       "t": "2026-12-08T04:16:47Z",
       "type": "cycle",
@@ -1128748,48 +1128820,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-08T05-01-57Z-missed-890.jpg"
-    },
-    {
-      "id": "2026-11-08T04-36-31Z-missed-889",
-      "t": "2026-11-08T04:36:31Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-08T04-36-31Z-missed-889.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "night",
-        "weather": "brouillard",
-        "context": "de nuit, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": false,
-          "shade": 1.202,
-          "kept": 0.667,
-          "area_ratio": 0.00043,
-          "duration_s": 3.0,
-          "frames": 4,
-          "width_m": 11.2,
-          "height_m": 5.6,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.0609,
-          0.5861,
-          0.0219,
-          0.0194
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T04-36-31Z-missed-889.jpg"
     }
   ]
 }
