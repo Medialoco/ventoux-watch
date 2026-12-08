@@ -2,6 +2,81 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-08T05-28-12Z-vehicle-15725",
+      "t": "2026-12-08T05:28:12Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "other",
+      "confidence": 0.891,
+      "thumb": "data/thumbs/2026-12-08T05-28-12Z-vehicle-15725.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 3.3,
+        "height_m": 1.9,
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.4652,
+          "area_grow": 7.76,
+          "clipped": true,
+          "shade": 0.682,
+          "kept": 0.309,
+          "area_ratio": 0.01617,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 3.3,
+          "height_m": 1.9,
+          "width_named_m": 3.3,
+          "height_named_m": 1.6,
+          "rise_ms": 0.41,
+          "drift_rate": 1.182,
+          "seen_as": [
+            "car 0.89 sur 78%"
+          ]
+        },
+        "surface": "roundabout",
+        "box": [
+          0.4384,
+          0.8594,
+          0.1533,
+          0.1339
+        ],
+        "trace": [
+          [
+            1796707689.93,
+            0.9531,
+            0.9556,
+            0.0469,
+            0.0444
+          ],
+          [
+            1796707690.93,
+            0.725,
+            0.9472,
+            0.1531,
+            0.0528
+          ],
+          [
+            1796707691.93,
+            0.5594,
+            0.9111,
+            0.1516,
+            0.0889
+          ],
+          [
+            1796707692.93,
+            0.45,
+            0.8722,
+            0.1266,
+            0.1278
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-08T05-28-12Z-vehicle-15725.jpg"
+    },
+    {
       "id": "2026-12-08T05-11-44Z-vehicle-15724",
       "t": "2026-12-08T05:11:44Z",
       "type": "vehicle",
@@ -1128868,48 +1128943,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-08T06-28-40Z-person-895.jpg"
-    },
-    {
-      "id": "2026-11-08T05-16-09Z-missed-894",
-      "t": "2026-11-08T05:16:09Z",
-      "type": "missed",
-      "label": "Tache trop large",
-      "zone": "other",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-08T05-16-09Z-missed-894.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Environ 27 m au sol. Rien ne roule et ne marche à cette taille : de la lumière ou de l'ombre.",
-        "period": "night",
-        "weather": "couvert",
-        "context": "de nuit, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0993,
-          "area_grow": 1.56,
-          "clipped": false,
-          "shade": 1.635,
-          "kept": 1.0,
-          "area_ratio": 0.00073,
-          "duration_s": 6.0,
-          "frames": 7,
-          "width_m": 27.2,
-          "height_m": 10.4,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.515,
-          "seen_as": []
-        },
-        "refused": "oversized",
-        "box": [
-          0.8578,
-          0.2306,
-          0.0328,
-          0.0222
-        ]
-      },
-      "closeup": "data/closeups/2026-11-08T05-16-09Z-missed-894.jpg"
     }
   ]
 }
