@@ -1,0 +1,9 @@
+[Unit]
+Description=Verifie que la chaine est vraiment en direct
+
+[Service]
+Type=oneshot
+User=ventoux
+WorkingDirectory=/opt/ventoux-watch
+ExecStart=/opt/ventoux-watch/.venv/bin/python -m scripts.antenne
+Nice=15

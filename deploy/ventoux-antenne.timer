@@ -1,0 +1,11 @@
+[Unit]
+Description=Controle du direct toutes les deux minutes
+
+[Timer]
+OnBootSec=3min
+# Deux minutes et non cinq : c'est le délai avant qu'on soit prévenu.
+OnUnitActiveSec=2min
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

@@ -26,6 +26,8 @@ _site/
 # Réponses OpenStreetMap et altitudes, refaites par scripts/build_scene.py
 data/osm/
 data/watch.lock
+# Ce que scripts/antenne.py a déjà dit, pour ne pas le redire à chaque tour.
+data/alertes.json
 # Créé par mkfs le jour où data/ est devenu une partition à lui seul, appartient
 # à root et reste illisible au veilleur. Sans cette ligne, chaque git status du
 # service se plaint d'un répertoire qu'il ne peut pas ouvrir.
