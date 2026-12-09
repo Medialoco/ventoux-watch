@@ -2,6 +2,134 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-09T05-47-57Z-missed-16015",
+      "t": "2026-12-09T05:47:57Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-09T05-47-57Z-missed-16015.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3864,
+          "area_grow": 21.48,
+          "clipped": false,
+          "shade": 0.956,
+          "kept": 0.462,
+          "area_ratio": 0.01174,
+          "duration_s": 11.0,
+          "frames": 12,
+          "width_m": 4.4,
+          "height_m": 4.9,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.132,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.0563,
+          0.675,
+          0.1125,
+          0.2222
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T05-47-57Z-missed-16015.jpg"
+    },
+    {
+      "id": "2026-12-09T05-44-03Z-motion-16014",
+      "t": "2026-12-09T05:44:03Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-09T05-44-03Z-motion-16014.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1321,
+          "area_grow": 0.12,
+          "clipped": false,
+          "shade": 0.942,
+          "kept": 0.214,
+          "area_ratio": 0.00055,
+          "duration_s": 10.0,
+          "frames": 11,
+          "width_m": 10.6,
+          "height_m": 9.4,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.75,
+          "drift_rate": 0.194,
+          "seen_as": []
+        },
+        "box": [
+          0.0828,
+          0.6222,
+          0.0531,
+          0.0833
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T05-44-03Z-motion-16014.jpg"
+    },
+    {
+      "id": "2026-12-09T05-41-38Z-missed-16013",
+      "t": "2026-12-09T05:41:38Z",
+      "type": "missed",
+      "label": "Panache de nuit",
+      "zone": "sky",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-09T05-41-38Z-missed-16013.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Une masse pâle monte, mais de nuit une fumée ne se distingue pas d'un nuage bas.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0055,
+          "area_grow": 3.3,
+          "clipped": false,
+          "shade": 1.164,
+          "kept": 0.0,
+          "area_ratio": 0.001,
+          "duration_s": 5.0,
+          "frames": 6,
+          "width_m": 48.3,
+          "height_m": 25.3,
+          "width_named_m": 53.4,
+          "height_named_m": 32.9,
+          "rise_ms": 1.38,
+          "drift_rate": 0.007,
+          "seen_as": [
+            "airplane 0.45 sur 0%",
+            "airplane 0.34 sur 0%"
+          ]
+        },
+        "refused": "night_plume",
+        "box": [
+          0.9109,
+          0.0861,
+          0.0328,
+          0.0306
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T05-41-38Z-missed-16013.jpg"
+    },
+    {
       "id": "2026-12-09T05-36-52Z-vehicle-16012",
       "t": "2026-12-09T05:36:52Z",
       "type": "vehicle",
