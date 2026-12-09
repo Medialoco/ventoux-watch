@@ -2,6 +2,180 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-09T04-20-23Z-motion-16001",
+      "t": "2026-12-09T04:20:23Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-09T04-20-23Z-motion-16001.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1239,
+          "area_grow": 1.48,
+          "clipped": false,
+          "shade": 1.266,
+          "kept": 0.905,
+          "area_ratio": 0.00462,
+          "duration_s": 9.0,
+          "frames": 10,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.218,
+          "seen_as": []
+        },
+        "box": [
+          0.0906,
+          0.2694,
+          0.0594,
+          0.0778
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T04-20-23Z-motion-16001.jpg"
+    },
+    {
+      "id": "2026-12-09T04-20-20Z-cycle-16000",
+      "t": "2026-12-09T04:20:20Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "other",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-09T04-20-20Z-cycle-16000.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1113,
+          "area_grow": 1.5,
+          "clipped": false,
+          "shade": 1.252,
+          "kept": 0.778,
+          "area_ratio": 0.00073,
+          "duration_s": 6.0,
+          "frames": 7,
+          "width_m": 3.1,
+          "height_m": 3.6,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 1.03,
+          "drift_rate": 0.778,
+          "seen_as": []
+        },
+        "box": [
+          0.8891,
+          0.5472,
+          0.0187,
+          0.0389
+        ],
+        "trace": [
+          [
+            1796790014.93,
+            0.9812,
+            0.6139,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796790015.93,
+            0.9812,
+            0.6139,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796790016.93,
+            0.9812,
+            0.6139,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796790017.93,
+            0.9812,
+            0.6139,
+            0.0125,
+            0.0389
+          ],
+          [
+            1796790018.93,
+            0.8891,
+            0.5472,
+            0.0187,
+            0.0389
+          ],
+          [
+            1796790019.93,
+            0.8891,
+            0.5472,
+            0.0187,
+            0.0389
+          ],
+          [
+            1796790020.93,
+            0.8891,
+            0.5472,
+            0.0187,
+            0.0389
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T04-20-20Z-cycle-16000.jpg"
+    },
+    {
+      "id": "2026-12-09T04-11-20Z-missed-15999",
+      "t": "2026-12-09T04:11:20Z",
+      "type": "missed",
+      "label": "Tache trop large",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-09T04-11-20Z-missed-15999.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Environ 33 m au sol. Rien ne roule et ne marche à cette taille : de la lumière ou de l'ombre.",
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.4035,
+          "area_grow": 0.98,
+          "clipped": false,
+          "shade": 1.184,
+          "kept": 0.917,
+          "area_ratio": 0.00047,
+          "duration_s": 6.0,
+          "frames": 7,
+          "width_m": 32.8,
+          "height_m": 24.6,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.31,
+          "seen_as": []
+        },
+        "refused": "oversized",
+        "box": [
+          0.1422,
+          0.4667,
+          0.025,
+          0.0333
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T04-11-20Z-missed-15999.jpg"
+    },
+    {
       "id": "2026-12-09T04-08-58Z-missed-15998",
       "t": "2026-12-09T04:08:58Z",
       "type": "missed",
