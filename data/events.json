@@ -2,6 +2,62 @@
   "version": "0.6.48",
   "events": [
     {
+      "id": "2026-12-09T13-44-29Z-cycle-16212",
+      "t": "2026-12-09T13:44:29Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-09T13-44-29Z-cycle-16212.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0511,
+          "area_grow": 1.7,
+          "clipped": false,
+          "shade": 0.771,
+          "kept": 0.75,
+          "area_ratio": 0.00073,
+          "duration_s": 2.9,
+          "frames": 2,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 1.022,
+          "seen_as": []
+        },
+        "box": [
+          0.9516,
+          0.9333,
+          0.0141,
+          0.0306
+        ],
+        "trace": [
+          [
+            1796823866.18,
+            0.9516,
+            0.9333,
+            0.0141,
+            0.0306
+          ],
+          [
+            1796823869.06,
+            0.9094,
+            0.9611,
+            0.0187,
+            0.0389
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-09T13-44-29Z-cycle-16212.jpg"
+    },
+    {
       "id": "2026-12-09T13-39-36Z-vehicle-16211",
       "t": "2026-12-09T13:39:36Z",
       "type": "vehicle",
@@ -1137093,109 +1137149,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-09T13-49-18Z-missed-1246.jpg"
-    },
-    {
-      "id": "2026-11-09T13-40-30Z-vehicle-1245",
-      "t": "2026-11-09T13:40:30Z",
-      "type": "vehicle",
-      "label": "Voiture bleue",
-      "zone": "roundabout",
-      "confidence": 0.864,
-      "thumb": "data/thumbs/2026-11-09T13-40-30Z-vehicle-1245.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 2.7,
-        "height_m": 1.7,
-        "period": "day",
-        "weather": "brouillard",
-        "context": "de jour, brouillard",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.3381,
-          "area_grow": 0.09,
-          "clipped": false,
-          "shade": 0.719,
-          "kept": 0.167,
-          "area_ratio": 0.00061,
-          "duration_s": 7.0,
-          "frames": 8,
-          "width_m": 2.7,
-          "height_m": 1.7,
-          "width_named_m": 2.8,
-          "height_named_m": 1.6,
-          "rise_ms": 0.42,
-          "drift_rate": 0.539,
-          "seen_as": [
-            "car 0.86 sur 90%"
-          ]
-        },
-        "surface": "roundabout",
-        "box": [
-          0.3464,
-          0.7963,
-          0.1,
-          0.1019
-        ],
-        "trace": [
-          [
-            1794231623.0,
-            0.3563,
-            0.8083,
-            0.0797,
-            0.0861
-          ],
-          [
-            1794231624.0,
-            0.2562,
-            0.7444,
-            0.0391,
-            0.0667
-          ],
-          [
-            1794231625.0,
-            0.1609,
-            0.6972,
-            0.0375,
-            0.0556
-          ],
-          [
-            1794231626.0,
-            0.1125,
-            0.6722,
-            0.0266,
-            0.0278
-          ],
-          [
-            1794231627.0,
-            0.0984,
-            0.6583,
-            0.0219,
-            0.0278
-          ],
-          [
-            1794231628.0,
-            0.0984,
-            0.6583,
-            0.0219,
-            0.0278
-          ],
-          [
-            1794231629.0,
-            0.0984,
-            0.6583,
-            0.0219,
-            0.0278
-          ],
-          [
-            1794231630.0,
-            0.0984,
-            0.6583,
-            0.0219,
-            0.0278
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-09T13-40-30Z-vehicle-1245.jpg"
     }
   ]
 }
