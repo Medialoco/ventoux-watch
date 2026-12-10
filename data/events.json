@@ -2,6 +2,153 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-10T06-23-05Z-cycle-18",
+      "t": "2026-12-10T06:23:05Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "roundabout",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-10T06-23-05Z-cycle-18.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 1.8,
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2368,
+          "area_grow": 0.28,
+          "clipped": false,
+          "shade": 0.824,
+          "kept": 0.389,
+          "area_ratio": 0.00079,
+          "duration_s": 2.0,
+          "frames": 3,
+          "width_m": 1.8,
+          "height_m": 2.1,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 1.62,
+          "drift_rate": 2.705,
+          "seen_as": []
+        },
+        "surface": "island",
+        "box": [
+          0.2703,
+          0.7556,
+          0.0375,
+          0.075
+        ],
+        "trace": [
+          [
+            1796883783.09,
+            0.2703,
+            0.7556,
+            0.0375,
+            0.075
+          ],
+          [
+            1796883784.09,
+            0.1344,
+            0.6833,
+            0.0344,
+            0.05
+          ],
+          [
+            1796883785.09,
+            0.0844,
+            0.6389,
+            0.0219,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T06-23-05Z-cycle-18.jpg"
+    },
+    {
+      "id": "2026-12-10T06-21-21Z-motion-17",
+      "t": "2026-12-10T06:21:21Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-10T06-21-21Z-motion-17.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1741,
+          "area_grow": 1.41,
+          "clipped": false,
+          "shade": 1.189,
+          "kept": 0.091,
+          "area_ratio": 0.00082,
+          "duration_s": 32.0,
+          "frames": 29,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.112,
+          "seen_as": []
+        },
+        "box": [
+          0.0641,
+          0.2389,
+          0.0453,
+          0.1306
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T06-21-21Z-motion-17.jpg"
+    },
+    {
+      "id": "2026-12-10T06-15-19Z-motion-16",
+      "t": "2026-12-10T06:15:19Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-10T06-15-19Z-motion-16.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0868,
+          "area_grow": 0.34,
+          "clipped": true,
+          "shade": 1.249,
+          "kept": 0.0,
+          "area_ratio": 0.00057,
+          "duration_s": 6.0,
+          "frames": 7,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.311,
+          "seen_as": []
+        },
+        "box": [
+          0.0,
+          0.3139,
+          0.0406,
+          0.0556
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T06-15-19Z-motion-16.jpg"
+    },
+    {
       "id": "2026-12-10T06-10-06Z-motion-15",
       "t": "2026-12-10T06:10:06Z",
       "type": "motion",
@@ -1139428,48 +1139575,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-10T06-25-19Z-missed-1378.jpg"
-    },
-    {
-      "id": "2026-11-10T06-14-10Z-missed-1377",
-      "t": "2026-11-10T06:14:10Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-10T06-14-10Z-missed-1377.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0572,
-          "area_grow": 0.05,
-          "clipped": false,
-          "shade": 1.474,
-          "kept": 0.613,
-          "area_ratio": 0.00017,
-          "duration_s": 12.0,
-          "frames": 9,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.035,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.8078,
-          0.5472,
-          0.125,
-          0.0472
-        ]
-      },
-      "closeup": "data/closeups/2026-11-10T06-14-10Z-missed-1377.jpg"
     }
   ]
 }
