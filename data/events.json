@@ -2,6 +2,89 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-10T06-10-06Z-motion-15",
+      "t": "2026-12-10T06:10:06Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-10T06-10-06Z-motion-15.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "peu nuageux",
+        "context": "de nuit, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0358,
+          "area_grow": 0.34,
+          "clipped": false,
+          "shade": 1.322,
+          "kept": 0.08,
+          "area_ratio": 0.00043,
+          "duration_s": 15.0,
+          "frames": 15,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.061,
+          "seen_as": []
+        },
+        "box": [
+          0.0484,
+          0.3639,
+          0.0359,
+          0.0611
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T06-10-06Z-motion-15.jpg"
+    },
+    {
+      "id": "2026-12-10T06-08-26Z-missed-14",
+      "t": "2026-12-10T06:08:26Z",
+      "type": "missed",
+      "label": "Tache trop large",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-10T06-08-26Z-missed-14.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Environ 22 m au sol. Rien ne roule et ne marche à cette taille : de la lumière ou de l'ombre.",
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0362,
+          "area_grow": 0.83,
+          "clipped": true,
+          "shade": 1.95,
+          "kept": 0.714,
+          "area_ratio": 0.0022,
+          "duration_s": 2.0,
+          "frames": 3,
+          "width_m": 21.8,
+          "height_m": 15.8,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.244,
+          "seen_as": []
+        },
+        "refused": "oversized",
+        "box": [
+          0.9547,
+          0.2833,
+          0.0453,
+          0.0583
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T06-08-26Z-missed-14.jpg"
+    },
+    {
       "id": "2026-12-10T06-03-22Z-cycle-13",
       "t": "2026-12-10T06:03:22Z",
       "type": "cycle",
