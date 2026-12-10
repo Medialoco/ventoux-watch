@@ -2,6 +2,48 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-10T08-00-21Z-missed-38",
+      "t": "2026-12-10T08:00:21Z",
+      "type": "missed",
+      "label": "Nuage",
+      "zone": "sky",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-10T08-00-21Z-missed-38.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Une masse pâle monte, mais elle est dans le ciel. Rien n'y brûle.",
+        "period": "day",
+        "weather": "peu nuageux",
+        "context": "de jour, peu nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1693,
+          "area_grow": 3.11,
+          "clipped": false,
+          "shade": 1.178,
+          "kept": 0.589,
+          "area_ratio": 0.01776,
+          "duration_s": 5.0,
+          "frames": 6,
+          "width_m": 162.7,
+          "height_m": 77.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.299,
+          "seen_as": []
+        },
+        "refused": "cloud",
+        "box": [
+          0.5797,
+          0.175,
+          0.1453,
+          0.1222
+        ]
+      },
+      "closeup": "data/closeups/2026-12-10T08-00-21Z-missed-38.jpg"
+    },
+    {
       "id": "2026-12-10T07-55-56Z-motion-37",
       "t": "2026-12-10T07:55:56Z",
       "type": "motion",
@@ -1136905,47 +1136947,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-10T08-04-30Z-cycle-1438.jpg"
-    },
-    {
-      "id": "2026-11-10T07-59-57Z-motion-1437",
-      "t": "2026-11-10T07:59:57Z",
-      "type": "motion",
-      "label": "Mouvement détecté",
-      "zone": "road",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-10T07-59-57Z-motion-1437.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
-        "period": "day",
-        "weather": "couvert",
-        "context": "de jour, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0322,
-          "area_grow": 0.07,
-          "clipped": false,
-          "shade": 1.216,
-          "kept": 0.0,
-          "area_ratio": 9e-05,
-          "duration_s": 20.4,
-          "frames": 12,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.012,
-          "seen_as": []
-        },
-        "box": [
-          0.6391,
-          0.4444,
-          0.1,
-          0.0139
-        ]
-      },
-      "closeup": "data/closeups/2026-11-10T07-59-57Z-motion-1437.jpg"
     }
   ]
 }
