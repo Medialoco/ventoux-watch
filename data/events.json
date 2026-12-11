@@ -2,6 +2,234 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-11T06-02-07Z-motion-197",
+      "t": "2026-12-11T06:02:07Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-11T06-02-07Z-motion-197.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.058,
+          "area_grow": 0.33,
+          "clipped": false,
+          "shade": 1.267,
+          "kept": 0.188,
+          "area_ratio": 0.00043,
+          "duration_s": 11.0,
+          "frames": 12,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.2,
+          "seen_as": []
+        },
+        "box": [
+          0.0531,
+          0.4278,
+          0.0297,
+          0.0444
+        ]
+      },
+      "closeup": "data/closeups/2026-12-11T06-02-07Z-motion-197.jpg"
+    },
+    {
+      "id": "2026-12-11T05-55-25Z-cycle-196",
+      "t": "2026-12-11T05:55:25Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "other",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-11T05-55-25Z-cycle-196.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 1.5,
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0184,
+          "area_grow": 0.31,
+          "clipped": false,
+          "shade": 1.285,
+          "kept": 0.967,
+          "area_ratio": 0.00073,
+          "duration_s": 10.0,
+          "frames": 11,
+          "width_m": 1.5,
+          "height_m": 1.7,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.0,
+          "seen_as": []
+        },
+        "surface": "building",
+        "box": [
+          0.7953,
+          0.7389,
+          0.0359,
+          0.075
+        ],
+        "trace": [
+          [
+            1796968515.86,
+            0.7953,
+            0.7361,
+            0.0297,
+            0.0806
+          ],
+          [
+            1796968516.86,
+            0.7953,
+            0.7361,
+            0.0297,
+            0.0806
+          ],
+          [
+            1796968517.86,
+            0.7953,
+            0.7361,
+            0.0297,
+            0.0778
+          ],
+          [
+            1796968518.86,
+            0.7953,
+            0.7361,
+            0.0297,
+            0.0778
+          ],
+          [
+            1796968519.86,
+            0.7953,
+            0.7389,
+            0.0359,
+            0.075
+          ],
+          [
+            1796968520.86,
+            0.7953,
+            0.7389,
+            0.0359,
+            0.075
+          ],
+          [
+            1796968521.86,
+            0.7953,
+            0.7389,
+            0.0359,
+            0.075
+          ],
+          [
+            1796968522.86,
+            0.7953,
+            0.7389,
+            0.0359,
+            0.075
+          ],
+          [
+            1796968523.86,
+            0.8078,
+            0.7722,
+            0.0234,
+            0.0417
+          ],
+          [
+            1796968524.86,
+            0.8078,
+            0.775,
+            0.0234,
+            0.0361
+          ],
+          [
+            1796968525.86,
+            0.8078,
+            0.775,
+            0.0203,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-11T05-55-25Z-cycle-196.jpg"
+    },
+    {
+      "id": "2026-12-11T05-53-18Z-vehicle-195",
+      "t": "2026-12-11T05:53:18Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "road",
+      "confidence": 0.604,
+      "thumb": "data/thumbs/2026-12-11T05-53-18Z-vehicle-195.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": true,
+        "measured": {
+          "travel": 0.0561,
+          "area_grow": 0.62,
+          "clipped": false,
+          "shade": 0.96,
+          "kept": 0.25,
+          "area_ratio": 0.00063,
+          "duration_s": 2.0,
+          "frames": 3,
+          "width_m": 5.5,
+          "height_m": 4.0,
+          "width_named_m": 6.0,
+          "height_named_m": 4.3,
+          "rise_ms": 2.31,
+          "drift_rate": 0.671,
+          "seen_as": [
+            "truck 0.60 sur 87%"
+          ]
+        },
+        "surface": "path",
+        "box": [
+          0.0968,
+          0.6594,
+          0.0387,
+          0.0498
+        ],
+        "trace": [
+          [
+            1796968396.86,
+            0.1016,
+            0.6722,
+            0.0281,
+            0.0361
+          ],
+          [
+            1796968397.86,
+            0.0844,
+            0.6472,
+            0.0234,
+            0.0361
+          ],
+          [
+            1796968398.86,
+            0.0703,
+            0.6306,
+            0.0187,
+            0.0333
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-11T05-53-18Z-vehicle-195.jpg"
+    },
+    {
       "id": "2026-12-11T05-51-44Z-motion-194",
       "t": "2026-12-11T05:51:44Z",
       "type": "motion",
