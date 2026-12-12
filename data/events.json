@@ -2,6 +2,78 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-12T06-05-20Z-cycle-438",
+      "t": "2026-12-12T06:05:20Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-12T06-05-20Z-cycle-438.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "night",
+        "weather": "ciel dégagé",
+        "context": "de nuit, ciel dégagé",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0188,
+          "area_grow": 0.92,
+          "clipped": false,
+          "shade": 0.843,
+          "kept": 0.167,
+          "area_ratio": 0.00043,
+          "duration_s": 3.0,
+          "frames": 4,
+          "width_m": 4.4,
+          "height_m": 5.7,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.387,
+          "seen_as": []
+        },
+        "box": [
+          0.2359,
+          0.6278,
+          0.0156,
+          0.0361
+        ],
+        "trace": [
+          [
+            1797055517.86,
+            0.2375,
+            0.6278,
+            0.0141,
+            0.0333
+          ],
+          [
+            1797055518.86,
+            0.2359,
+            0.6278,
+            0.0156,
+            0.0361
+          ],
+          [
+            1797055519.86,
+            0.2578,
+            0.6083,
+            0.0125,
+            0.0417
+          ],
+          [
+            1797055520.86,
+            0.2562,
+            0.6278,
+            0.0141,
+            0.0306
+          ]
+        ],
+        "count": 2,
+        "since": "2026-12-12T06:05:20Z"
+      },
+      "closeup": "data/closeups/2026-12-12T06-05-20Z-cycle-438.jpg"
+    },
+    {
       "id": "2026-12-12T05-33-49Z-cycle-435",
       "t": "2026-12-12T05:33:49Z",
       "type": "cycle",
@@ -1098666,48 +1098738,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-12T07-04-04Z-missed-2285.jpg"
-    },
-    {
-      "id": "2026-11-12T06-04-03Z-missed-2284",
-      "t": "2026-11-12T06:04:03Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-12T06-04-03Z-missed-2284.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "twilight",
-        "weather": "brouillard",
-        "context": "au crépuscule, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.1308,
-          "area_grow": 0.15,
-          "clipped": true,
-          "shade": 1.18,
-          "kept": 1.0,
-          "area_ratio": 0.00033,
-          "duration_s": 2.4,
-          "frames": 3,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.529,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.9609,
-          0.6111,
-          0.0391,
-          0.0556
-        ]
-      },
-      "closeup": "data/closeups/2026-11-12T06-04-03Z-missed-2284.jpg"
     }
   ]
 }
