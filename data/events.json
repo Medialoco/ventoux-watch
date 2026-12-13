@@ -2,6 +2,89 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-13T08-04-00Z-motion-1435",
+      "t": "2026-12-13T08:04:00Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-13T08-04-00Z-motion-1435.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "nuageux",
+        "context": "de jour, nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0361,
+          "area_grow": 0.17,
+          "clipped": false,
+          "shade": 1.188,
+          "kept": 0.432,
+          "area_ratio": 0.00056,
+          "duration_s": 4.0,
+          "frames": 5,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.092,
+          "seen_as": []
+        },
+        "box": [
+          0.0219,
+          0.3278,
+          0.0578,
+          0.0639
+        ]
+      },
+      "closeup": "data/closeups/2026-12-13T08-04-00Z-motion-1435.jpg"
+    },
+    {
+      "id": "2026-12-13T08-01-10Z-missed-1434",
+      "t": "2026-12-13T08:01:10Z",
+      "type": "missed",
+      "label": "Véhicule non nommé",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-13T08-01-10Z-missed-1434.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "nuageux",
+        "context": "de jour, nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.188,
+          "area_grow": 1.92,
+          "clipped": false,
+          "shade": 1.18,
+          "kept": 0.714,
+          "area_ratio": 0.00083,
+          "duration_s": 20.0,
+          "frames": 19,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.193,
+          "seen_as": []
+        },
+        "refused": "unnamed_vehicle",
+        "box": [
+          0.0094,
+          0.3694,
+          0.0453,
+          0.0389
+        ]
+      },
+      "closeup": "data/closeups/2026-12-13T08-01-10Z-missed-1434.jpg"
+    },
+    {
       "id": "2026-12-13T07-58-52Z-motion-1433",
       "t": "2026-12-13T07:58:52Z",
       "type": "motion",
@@ -1156385,48 +1156468,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-13T08-08-02Z-cycle-2552.jpg"
-    },
-    {
-      "id": "2026-11-13T08-01-17Z-missed-2551",
-      "t": "2026-11-13T08:01:17Z",
-      "type": "missed",
-      "label": "Masse dans le ciel",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-13T08-01-17Z-missed-2551.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Trop large pour un avion. Nuage, ou changement de lumière.",
-        "period": "day",
-        "weather": "nuageux",
-        "context": "de jour, nuageux",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.2743,
-          "area_grow": 131.48,
-          "clipped": true,
-          "shade": 3.47,
-          "kept": 0.229,
-          "area_ratio": 0.03082,
-          "duration_s": 5.3,
-          "frames": 4,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.105,
-          "seen_as": []
-        },
-        "refused": "sky_mass",
-        "box": [
-          0.8219,
-          0.8028,
-          0.1562,
-          0.1972
-        ]
-      },
-      "closeup": "data/closeups/2026-11-13T08-01-17Z-missed-2551.jpg"
     }
   ]
 }
