@@ -2,6 +2,48 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-17T03-54-13Z-missed-2768",
+      "t": "2026-12-17T03:54:13Z",
+      "type": "missed",
+      "label": "Brouillard",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-17T03-54-13Z-missed-2768.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
+        "period": "night",
+        "weather": "brouillard",
+        "context": "de nuit, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1342,
+          "area_grow": 0.38,
+          "clipped": false,
+          "shade": 1.23,
+          "kept": 0.583,
+          "area_ratio": 0.00044,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 11.7,
+          "height_m": 9.8,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 4.821,
+          "seen_as": []
+        },
+        "refused": "fog",
+        "box": [
+          0.1484,
+          0.5833,
+          0.0281,
+          0.0417
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T03-54-13Z-missed-2768.jpg"
+    },
+    {
       "id": "2026-12-17T02-40-51Z-missed-2767",
       "t": "2026-12-17T02:40:51Z",
       "type": "missed",
@@ -1130875,48 +1130917,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-17T05-53-06Z-cycle-4174.jpg"
-    },
-    {
-      "id": "2026-11-17T03-21-36Z-missed-4171",
-      "t": "2026-11-17T03:21:36Z",
-      "type": "missed",
-      "label": "Brouillard",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-17T03-21-36Z-missed-4171.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
-        "period": "night",
-        "weather": "brouillard",
-        "context": "de nuit, brouillard",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": false,
-          "shade": 0.868,
-          "kept": 0.0,
-          "area_ratio": 0.0001,
-          "duration_s": 3.0,
-          "frames": 4,
-          "width_m": 0.0,
-          "height_m": 0.0,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": []
-        },
-        "refused": "fog",
-        "box": [
-          0.2313,
-          0.0278,
-          0.0063,
-          0.0167
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T03-21-36Z-missed-4171.jpg"
     }
   ]
 }
