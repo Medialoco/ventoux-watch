@@ -2,6 +2,48 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-17T07-00-56Z-missed-2773",
+      "t": "2026-12-17T07:00:56Z",
+      "type": "missed",
+      "label": "Brouillard",
+      "zone": "slope",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-17T07-00-56Z-missed-2773.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "La crête du Ventoux a disparu : le brouillard est descendu. Il rend visibles les faisceaux des lampes et les bancs qui dérivent, et tout cela a la taille, la couleur et la croissance de ce qu'on cherche.",
+        "period": "twilight",
+        "weather": "brouillard",
+        "context": "au crépuscule, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1806,
+          "area_grow": 1.38,
+          "clipped": false,
+          "shade": 1.876,
+          "kept": 0.65,
+          "area_ratio": 0.00072,
+          "duration_s": 14.0,
+          "frames": 14,
+          "width_m": 59.9,
+          "height_m": 43.9,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.107,
+          "seen_as": []
+        },
+        "refused": "fog",
+        "box": [
+          0.0156,
+          0.4639,
+          0.0875,
+          0.1139
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T07-00-56Z-missed-2773.jpg"
+    },
+    {
       "id": "2026-12-17T06-40-50Z-motion-2772",
       "t": "2026-12-17T06:40:50Z",
       "type": "motion",
@@ -1130653,124 +1130695,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-17T07-06-44Z-vehicle-4181.jpg"
-    },
-    {
-      "id": "2026-11-17T06-54-58Z-vehicle-4180",
-      "t": "2026-11-17T06:54:58Z",
-      "type": "vehicle",
-      "label": "Camion",
-      "zone": "other",
-      "confidence": 0.787,
-      "thumb": "data/thumbs/2026-11-17T06-54-58Z-vehicle-4180.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 6.1,
-        "height_m": 2.2,
-        "period": "twilight",
-        "weather": "couvert",
-        "context": "au crépuscule, couvert",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.6225,
-          "area_grow": 0.64,
-          "clipped": true,
-          "shade": 0.936,
-          "kept": 0.354,
-          "area_ratio": 0.0127,
-          "duration_s": 3.0,
-          "frames": 4,
-          "width_m": 6.1,
-          "height_m": 2.2,
-          "width_named_m": 5.9,
-          "height_named_m": 2.2,
-          "rise_ms": 0.81,
-          "drift_rate": 0.874,
-          "seen_as": [
-            "truck 0.79 sur 96%",
-            "person 0.36 sur 0%"
-          ]
-        },
-        "surface": "road",
-        "box": [
-          0.4925,
-          0.8293,
-          0.288,
-          0.1707
-        ],
-        "trace": [
-          [
-            1794898495.9,
-            0.8219,
-            0.8889,
-            0.1781,
-            0.1111
-          ],
-          [
-            1794898496.9,
-            0.5203,
-            0.85,
-            0.2313,
-            0.15
-          ],
-          [
-            1794898497.9,
-            0.3578,
-            0.7778,
-            0.1516,
-            0.1583
-          ],
-          [
-            1794898498.9,
-            0.2578,
-            0.725,
-            0.1016,
-            0.125
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T06-54-58Z-vehicle-4180.jpg"
-    },
-    {
-      "id": "2026-11-17T06-41-28Z-missed-4179",
-      "t": "2026-11-17T06:41:28Z",
-      "type": "missed",
-      "label": "Nuage",
-      "zone": "sky",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-17T06-41-28Z-missed-4179.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Une masse pâle monte, mais elle est dans le ciel. Rien n'y brûle.",
-        "period": "twilight",
-        "weather": "couvert",
-        "context": "au crépuscule, couvert",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.158,
-          "area_grow": 53.67,
-          "clipped": false,
-          "shade": 1.058,
-          "kept": 0.113,
-          "area_ratio": 0.00978,
-          "duration_s": 10.0,
-          "frames": 10,
-          "width_m": 118.9,
-          "height_m": 111.6,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 4.12,
-          "drift_rate": 0.223,
-          "seen_as": []
-        },
-        "refused": "cloud",
-        "box": [
-          0.8328,
-          0.0139,
-          0.0766,
-          0.1278
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T06-41-28Z-missed-4179.jpg"
     }
   ]
 }
