@@ -2,6 +2,163 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-17T15-08-45Z-motion-2876",
+      "t": "2026-12-17T15:08:45Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-17T15-08-45Z-motion-2876.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "brouillard",
+        "context": "de jour, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1496,
+          "area_grow": 0.15,
+          "clipped": false,
+          "shade": 0.771,
+          "kept": 0.75,
+          "area_ratio": 0.00065,
+          "duration_s": 24.0,
+          "frames": 23,
+          "width_m": 89.5,
+          "height_m": 38.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.73,
+          "drift_rate": 0.02,
+          "seen_as": []
+        },
+        "box": [
+          0.0063,
+          0.4528,
+          0.2391,
+          0.1806
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T15-08-45Z-motion-2876.jpg"
+    },
+    {
+      "id": "2026-12-17T14-59-26Z-motion-2873",
+      "t": "2026-12-17T14:59:27Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "other",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-17T14-59-26Z-motion-2873.jpg",
+      "clip_url": "",
+      "detail": {
+        "width_m": 1.4,
+        "period": "day",
+        "weather": "brouillard",
+        "context": "de jour, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0293,
+          "area_grow": 0.34,
+          "clipped": false,
+          "shade": 1.223,
+          "kept": 0.75,
+          "area_ratio": 0.0013,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 1.4,
+          "height_m": 1.8,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.011,
+          "seen_as": []
+        },
+        "surface": "roundabout",
+        "box": [
+          0.5437,
+          0.8,
+          0.0406,
+          0.0944
+        ],
+        "trace": [
+          [
+            1797519566.75,
+            0.5437,
+            0.8,
+            0.0406,
+            0.0944
+          ],
+          [
+            1797519567.75,
+            0.5484,
+            0.8583,
+            0.0359,
+            0.0361
+          ]
+        ],
+        "count": 2,
+        "since": "2026-12-17T14:59:26Z"
+      },
+      "closeup": "data/closeups/2026-12-17T14-59-26Z-motion-2873.jpg"
+    },
+    {
+      "id": "2026-12-17T14-59-26Z-cycle-2874",
+      "t": "2026-12-17T14:59:26Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-17T14-59-26Z-cycle-2874.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "brouillard",
+        "context": "de jour, brouillard",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0817,
+          "area_grow": 4.19,
+          "clipped": false,
+          "shade": 1.28,
+          "kept": 0.548,
+          "area_ratio": 0.00327,
+          "duration_s": 1.0,
+          "frames": 2,
+          "width_m": 10.7,
+          "height_m": 11.9,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 2.013,
+          "seen_as": []
+        },
+        "box": [
+          0.1562,
+          0.5917,
+          0.0406,
+          0.0806
+        ],
+        "trace": [
+          [
+            1797519565.75,
+            0.0938,
+            0.575,
+            0.0234,
+            0.0333
+          ],
+          [
+            1797519566.75,
+            0.1562,
+            0.5917,
+            0.0406,
+            0.0806
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T14-59-26Z-cycle-2874.jpg"
+    },
+    {
       "id": "2026-12-17T14-55-31Z-cycle-2871",
       "t": "2026-12-17T14:55:31Z",
       "type": "cycle",
@@ -1132008,106 +1132165,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-17T15-13-01Z-vehicle-4249.jpg"
-    },
-    {
-      "id": "2026-11-17T14-56-07Z-cycle-4248",
-      "t": "2026-11-17T14:56:07Z",
-      "type": "cycle",
-      "label": "Vélo",
-      "zone": "roundabout",
-      "confidence": 0.5,
-      "thumb": "data/thumbs/2026-11-17T14-56-07Z-cycle-4248.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 1.9,
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0516,
-          "area_grow": 14.43,
-          "clipped": false,
-          "shade": 1.029,
-          "kept": 0.289,
-          "area_ratio": 0.00676,
-          "duration_s": 2.0,
-          "frames": 2,
-          "width_m": 1.9,
-          "height_m": 1.8,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.3,
-          "drift_rate": 0.336,
-          "seen_as": []
-        },
-        "surface": "roundabout",
-        "box": [
-          0.1359,
-          0.8806,
-          0.0641,
-          0.1056
-        ],
-        "trace": [
-          [
-            1794927365.0,
-            0.2125,
-            0.9167,
-            0.0141,
-            0.0333
-          ],
-          [
-            1794927367.0,
-            0.1359,
-            0.8806,
-            0.0641,
-            0.1056
-          ]
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T14-56-07Z-cycle-4248.jpg"
-    },
-    {
-      "id": "2026-11-17T14-55-36Z-missed-4247",
-      "t": "2026-11-17T14:55:36Z",
-      "type": "missed",
-      "label": "Décor de l'îlot",
-      "zone": "roundabout",
-      "confidence": 0.3,
-      "thumb": "data/thumbs/2026-11-17T14-55-36Z-missed-4247.jpg",
-      "clip_url": "",
-      "detail": {
-        "reading": "Sur l'îlot central du rond-point, et ça n'a pas bougé. Les pierres et les figures y sont plantées.",
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": false,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": false,
-          "shade": 1.271,
-          "kept": 0.0,
-          "area_ratio": 0.00061,
-          "duration_s": 0.0,
-          "frames": 1,
-          "width_m": 0.5,
-          "height_m": 0.8,
-          "width_named_m": 0.0,
-          "height_named_m": 0.0,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": []
-        },
-        "refused": "island",
-        "box": [
-          0.2109,
-          0.8806,
-          0.0156,
-          0.0389
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T14-55-36Z-missed-4247.jpg"
     }
   ]
 }
