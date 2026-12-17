@@ -2,6 +2,118 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-17T07-57-16Z-motion-2778",
+      "t": "2026-12-17T07:57:16Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "other",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-17T07-57-16Z-motion-2778.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "ciel dégagé",
+        "context": "de jour, ciel dégagé",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.177,
+          "area_grow": 0.48,
+          "clipped": false,
+          "shade": 0.711,
+          "kept": 0.281,
+          "area_ratio": 0.00498,
+          "duration_s": 8.0,
+          "frames": 9,
+          "width_m": 3.1,
+          "height_m": 1.9,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.16,
+          "drift_rate": 0.208,
+          "seen_as": []
+        },
+        "box": [
+          0.3656,
+          0.8139,
+          0.0984,
+          0.1056
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T07-57-16Z-motion-2778.jpg"
+    },
+    {
+      "id": "2026-12-17T07-57-04Z-cycle-2777",
+      "t": "2026-12-17T07:57:04Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "other",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-17T07-57-04Z-cycle-2777.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "ciel dégagé",
+        "context": "de jour, ciel dégagé",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0335,
+          "area_grow": 1.34,
+          "clipped": false,
+          "shade": 1.224,
+          "kept": 0.0,
+          "area_ratio": 0.0007,
+          "duration_s": 4.0,
+          "frames": 4,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.237,
+          "seen_as": []
+        },
+        "surface": "sky",
+        "box": [
+          0.0078,
+          0.3778,
+          0.0156,
+          0.0333
+        ],
+        "trace": [
+          [
+            1797494220.98,
+            0.0078,
+            0.3778,
+            0.0156,
+            0.0333
+          ],
+          [
+            1797494221.98,
+            0.0078,
+            0.3778,
+            0.0156,
+            0.0333
+          ],
+          [
+            1797494223.98,
+            0.0,
+            0.3306,
+            0.0109,
+            0.0639
+          ],
+          [
+            1797494224.98,
+            0.0,
+            0.3306,
+            0.0109,
+            0.0639
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-17T07-57-04Z-cycle-2777.jpg"
+    },
+    {
       "id": "2026-12-17T07-43-56Z-vehicle-2776",
       "t": "2026-12-17T07:43:56Z",
       "type": "vehicle",
@@ -1130603,51 +1130715,6 @@
         ]
       },
       "closeup": "data/closeups/2026-11-17T07-59-09Z-vehicle-4187.jpg"
-    },
-    {
-      "id": "2026-11-17T07-55-59Z-vehicle-4186",
-      "t": "2026-11-17T07:55:59Z",
-      "type": "vehicle",
-      "label": "Voiture",
-      "zone": "roundabout",
-      "confidence": 0.5,
-      "thumb": "data/thumbs/2026-11-17T07-55-59Z-vehicle-4186.jpg",
-      "clip_url": "",
-      "detail": {
-        "width_m": 3.9,
-        "height_m": 1.8,
-        "period": "day",
-        "weather": "ciel dégagé",
-        "context": "de jour, ciel dégagé",
-        "autonomous": true,
-        "measured": {
-          "travel": 0.0,
-          "area_grow": 1.0,
-          "clipped": false,
-          "shade": 0.761,
-          "kept": 0.491,
-          "area_ratio": 0.00833,
-          "duration_s": 0.0,
-          "frames": 1,
-          "width_m": 3.9,
-          "height_m": 1.8,
-          "width_named_m": 4.5,
-          "height_named_m": 1.8,
-          "rise_ms": 0.0,
-          "drift_rate": 0.0,
-          "seen_as": [
-            "truck 0.38 sur 80%"
-          ]
-        },
-        "surface": "island",
-        "box": [
-          0.2221,
-          0.7563,
-          0.136,
-          0.0948
-        ]
-      },
-      "closeup": "data/closeups/2026-11-17T07-55-59Z-vehicle-4186.jpg"
     }
   ]
 }
