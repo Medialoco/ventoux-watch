@@ -2,6 +2,288 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-18T10-24-24Z-missed-3110",
+      "t": "2026-12-18T10:24:24Z",
+      "type": "missed",
+      "label": "Masse dans le ciel",
+      "zone": "sky",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-18T10-24-24Z-missed-3110.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Trop large pour un avion. Nuage, ou changement de lumière.",
+        "period": "day",
+        "weather": "couvert",
+        "context": "de jour, couvert",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.2966,
+          "area_grow": 147.62,
+          "clipped": true,
+          "shade": 1.416,
+          "kept": 0.277,
+          "area_ratio": 0.02883,
+          "duration_s": 16.5,
+          "frames": 11,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.021,
+          "seen_as": [
+            "car 0.89 sur 97%",
+            "car 0.81 sur 0%",
+            "car 0.79 sur 0%",
+            "person 0.77 sur 0%"
+          ]
+        },
+        "refused": "sky_mass",
+        "box": [
+          0.8578,
+          0.7972,
+          0.1422,
+          0.2028
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T10-24-24Z-missed-3110.jpg"
+    },
+    {
+      "id": "2026-12-18T10-23-31Z-vehicle-3109",
+      "t": "2026-12-18T10:23:31Z",
+      "type": "vehicle",
+      "label": "Voiture",
+      "zone": "road",
+      "confidence": 0.629,
+      "thumb": "data/thumbs/2026-12-18T10-23-31Z-vehicle-3109.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "couvert",
+        "context": "de jour, couvert",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.479,
+          "area_grow": 0.18,
+          "clipped": true,
+          "shade": 1.777,
+          "kept": 0.474,
+          "area_ratio": 0.00215,
+          "duration_s": 14.4,
+          "frames": 12,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.421,
+          "seen_as": [
+            "person 0.86 sur 0%",
+            "truck 0.71 sur 0%",
+            "bus 0.63 sur 66%",
+            "bus 0.27 sur 21%"
+          ]
+        },
+        "box": [
+          0.8941,
+          0.6619,
+          0.068,
+          0.1114
+        ],
+        "trace": [
+          [
+            1797589397.43,
+            0.9266,
+            0.6333,
+            0.0734,
+            0.1611
+          ],
+          [
+            1797589398.78,
+            0.7688,
+            0.6861,
+            0.0125,
+            0.0583
+          ],
+          [
+            1797589399.99,
+            0.7641,
+            0.6861,
+            0.0156,
+            0.0639
+          ],
+          [
+            1797589401.13,
+            0.7578,
+            0.6944,
+            0.0156,
+            0.0583
+          ],
+          [
+            1797589402.61,
+            0.7375,
+            0.7,
+            0.0203,
+            0.0694
+          ],
+          [
+            1797589404.68,
+            0.7156,
+            0.7167,
+            0.0203,
+            0.075
+          ],
+          [
+            1797589405.88,
+            0.6906,
+            0.7333,
+            0.0172,
+            0.075
+          ],
+          [
+            1797589407.05,
+            0.6594,
+            0.75,
+            0.0234,
+            0.0722
+          ],
+          [
+            1797589408.27,
+            0.6188,
+            0.7611,
+            0.025,
+            0.075
+          ],
+          [
+            1797589409.43,
+            0.5813,
+            0.775,
+            0.0234,
+            0.0917
+          ],
+          [
+            1797589410.56,
+            0.5437,
+            0.8,
+            0.0266,
+            0.0944
+          ],
+          [
+            1797589411.81,
+            0.5,
+            0.8278,
+            0.0234,
+            0.0917
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T10-23-31Z-vehicle-3109.jpg"
+    },
+    {
+      "id": "2026-12-18T10-21-29Z-cycle-3108",
+      "t": "2026-12-18T10:21:29Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-18T10-21-29Z-cycle-3108.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "couvert",
+        "context": "de jour, couvert",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.0892,
+          "area_grow": 2.88,
+          "clipped": false,
+          "shade": 0.238,
+          "kept": 0.1,
+          "area_ratio": 0.00288,
+          "duration_s": 5.2,
+          "frames": 3,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.047,
+          "seen_as": []
+        },
+        "box": [
+          0.925,
+          0.8944,
+          0.0328,
+          0.0306
+        ],
+        "trace": [
+          [
+            1797589284.45,
+            0.8656,
+            0.8806,
+            0.0359,
+            0.0278
+          ],
+          [
+            1797589287.14,
+            0.925,
+            0.8944,
+            0.0328,
+            0.0306
+          ],
+          [
+            1797589289.64,
+            0.8609,
+            0.9639,
+            0.0797,
+            0.0361
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T10-21-29Z-cycle-3108.jpg"
+    },
+    {
+      "id": "2026-12-18T10-20-18Z-motion-3107",
+      "t": "2026-12-18T10:20:18Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-18T10-20-18Z-motion-3107.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "couvert",
+        "context": "de jour, couvert",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.3497,
+          "area_grow": 0.41,
+          "clipped": false,
+          "shade": 2.421,
+          "kept": 0.1,
+          "area_ratio": 0.00049,
+          "duration_s": 15.9,
+          "frames": 9,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.348,
+          "seen_as": []
+        },
+        "box": [
+          0.8609,
+          0.6028,
+          0.0625,
+          0.0194
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T10-20-18Z-motion-3107.jpg"
+    },
+    {
       "id": "2026-12-18T10-15-19Z-cycle-3106",
       "t": "2026-12-18T10:15:19Z",
       "type": "cycle",
