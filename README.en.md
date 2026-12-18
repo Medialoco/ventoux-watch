@@ -8,6 +8,8 @@ The associated YouTube stream shows the Mont Serein webcam, analysed at 1 frame/
 
 Watcher v0.6.48.
 
+The article explains how the radio detects movement in the Mont Serein webcam feed. [« Que se passe-t-il au Mont Serein ? » : OpenCV et YOLO11 sur Raspberry Pi 5](https://www.programmez.com/magazine/article/que-se-passe-t-il-au-mont-serein-opencv-et-yolo11-sur-raspberry-pi-5), *Programmez!* hors-série n°25 « I.A. », 2027-01, p. 56.
+
 ## Listen
 
 | Role | URL / file |

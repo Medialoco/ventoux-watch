@@ -8,6 +8,8 @@ Le flux YouTube associé montre la webcam du Mont Serein, analysée à 1 image/s
 
 Veilleur v0.6.48.
 
+L’article décrit comment la radio repère les mouvements sur la webcam du Mont Serein. [« Que se passe-t-il au Mont Serein ? » : OpenCV et YOLO11 sur Raspberry Pi 5](https://www.programmez.com/magazine/article/que-se-passe-t-il-au-mont-serein-opencv-et-yolo11-sur-raspberry-pi-5), *Programmez!* hors-série n°25 « I.A. », 2027-01, p. 56.
+
 ## Écouter
 
 | Rôle | URL / fichier |
