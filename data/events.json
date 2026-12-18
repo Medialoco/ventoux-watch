@@ -2,6 +2,103 @@
   "version": "0.6.49",
   "events": [
     {
+      "id": "2026-12-18T11-26-55Z-cycle-3132",
+      "t": "2026-12-18T11:26:55Z",
+      "type": "cycle",
+      "label": "Vélo",
+      "zone": "road",
+      "confidence": 0.5,
+      "thumb": "data/thumbs/2026-12-18T11-26-55Z-cycle-3132.jpg",
+      "clip_url": "",
+      "detail": {
+        "period": "day",
+        "weather": "nuageux",
+        "context": "de jour, nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.1526,
+          "area_grow": 0.74,
+          "clipped": false,
+          "shade": 3.248,
+          "kept": 0.2,
+          "area_ratio": 0.00139,
+          "duration_s": 1.2,
+          "frames": 2,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 3.019,
+          "seen_as": []
+        },
+        "box": [
+          0.9641,
+          0.8083,
+          0.0281,
+          0.0667
+        ],
+        "trace": [
+          [
+            1797593214.56,
+            0.9641,
+            0.8083,
+            0.0281,
+            0.0667
+          ],
+          [
+            1797593215.75,
+            0.8609,
+            0.7056,
+            0.0312,
+            0.0444
+          ]
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T11-26-55Z-cycle-3132.jpg"
+    },
+    {
+      "id": "2026-12-18T11-25-49Z-motion-3131",
+      "t": "2026-12-18T11:25:49Z",
+      "type": "motion",
+      "label": "Mouvement détecté",
+      "zone": "road",
+      "confidence": 0.3,
+      "thumb": "data/thumbs/2026-12-18T11-25-49Z-motion-3131.jpg",
+      "clip_url": "",
+      "detail": {
+        "reading": "Quelque chose a traversé la chaussée ou le rond-point, sans classe sûre.",
+        "period": "day",
+        "weather": "nuageux",
+        "context": "de jour, nuageux",
+        "autonomous": false,
+        "measured": {
+          "travel": 0.138,
+          "area_grow": 1.65,
+          "clipped": false,
+          "shade": 0.607,
+          "kept": 0.0,
+          "area_ratio": 0.00086,
+          "duration_s": 12.1,
+          "frames": 7,
+          "width_m": 0.0,
+          "height_m": 0.0,
+          "width_named_m": 0.0,
+          "height_named_m": 0.0,
+          "rise_ms": 0.0,
+          "drift_rate": 0.22,
+          "seen_as": []
+        },
+        "box": [
+          0.55,
+          0.4972,
+          0.0516,
+          0.0167
+        ]
+      },
+      "closeup": "data/closeups/2026-12-18T11-25-49Z-motion-3131.jpg"
+    },
+    {
       "id": "2026-12-18T11-16-12Z-missed-3130",
       "t": "2026-12-18T11:16:12Z",
       "type": "missed",
